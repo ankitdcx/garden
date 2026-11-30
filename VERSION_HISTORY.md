@@ -18,9 +18,9 @@ This page is a navigation summary. It does not itself admit, supersede or certif
 | v15.5 | [canonical/current/](canonical/current/) | Five-file source release | **Current canonical** |
 | v15.6 | [complete candidate](canonical/candidates/v15.6/README.md) · [supporting deltas](design_deltas/v15.6/) | Five-file candidate plus incremental supporting work | Noncanonical candidate |
 | v15.7 | [complete candidate](canonical/candidates/v15.7/README.md) · [supporting deltas](design_deltas/v15.7/) | Five-file candidate plus incremental supporting work | Noncanonical candidate |
-| v15.8 | [design_deltas/v15.8/](design_deltas/v15.8/) | Source-labelled additions and recovery material | Historical/noncanonical |
-| v15.9 | [design_deltas/v15.9/](design_deltas/v15.9/) | Review material and selected source-level closure clauses | Historical/noncanonical |
-| v15.9.1 | [design_deltas/v15.9.1/](design_deltas/v15.9.1/) | GCSC, SAL and SAC source extracts and semantic patches | Historical/noncanonical |
+| v15.8 | [design_deltas/v15.8/](design_deltas/v15.8/) | Source-labelled additions and recovery material | Noncanonical source extracts |
+| v15.9 | [design_deltas/v15.9/](design_deltas/v15.9/) | Review material and selected source-level closure clauses | Noncanonical source extracts |
+| v15.9.1 | [design_deltas/v15.9.1/](design_deltas/v15.9.1/) | GCSC, SAL and SAC source extracts and semantic patches | Noncanonical source extracts |
 | v15.10 | [design_deltas/v15.10/](design_deltas/v15.10/README.md) | Generative design, abstraction, technical candidates and scientific research | Noncanonical working design/research |
 | v15.11 | [design_deltas/v15.11/](design_deltas/v15.11/CANDIDATE_RETENTION_LEDGER.md) | Focused additive candidate directions and review material | Noncanonical candidate set |
 | v16.0 working candidate | [candidate workspace](design_deltas/v16/README.md) | **Partial** applied housing-system candidate HOME-001, verification plan and BIZ-001 universal framework; not a full five-file successor | Noncanonical candidate |
@@ -28,13 +28,13 @@ This page is a navigation summary. It does not itself admit, supersede or certif
 
 HOME-001 and BIZ-001 are proprietary assets subject to the [LICENSE](LICENSE).
 
-## How to interpret the lineage
+## Document classes
 
 - **Whole-release candidate:** a complete proposed successor source set, stored under `canonical/candidates/`.
-- **Incremental delta:** a smaller proposal, source extract, research record or recovery item, stored under `design_deltas/`.
+- **Incremental delta:** a smaller proposal, source extract or research record, stored under `design_deltas/`.
 - **Future planning:** an evaluation path, not a release or an implied commitment to create a new canonical version.
 
-A version may have both a complete candidate and supporting deltas. These are distinct artifacts, not interchangeable copies. A candidate can be deferred, incomplete, superseded within its own workstream or useful only as historical evidence.
+A version may have both a complete candidate and supporting deltas. These are distinct artifacts, not interchangeable copies. Candidate completeness and admission status must be assessed separately.
 
 ## Authority rule
 

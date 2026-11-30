@@ -1,7 +1,5 @@
 # Garden v16 — universal design and HOME-001
 
-**Opened:** 2026-11-23  
-**Scope revised:** 2026-11-27  
 **Status:** NONCANONICAL PARTIAL CANDIDATE — NOT A COMPLETE SUCCESSOR RELEASE.
 
 Garden v16 retains two directions: BIZ-001, the universal modular business design and optimization framework, and HOME-001, the applied modular housing-system design. It does not replace Garden v15.5 / GSL v45.1 or admit any earlier candidates.
@@ -13,7 +11,7 @@ Garden v16 retains two directions: BIZ-001, the universal modular business desig
 - [HOME-001 — Modular reconfigurable housing design](GARDEN_HOME_001_CANDIDATE.md): controlling candidate specification.
 - [HOME-001 verification](HOME_001_VERIFICATION.md): 31 test obligations, counterexamples, evidence and admission requirements.
 
-The design uses 4 × 4 ft (16 sq ft) planning cells, optional interchangeable walls and doors on eligible edges, adaptable rooms and paths, adjoining site-planning cells, variable requested floors and basements, a central stair/lift/slide zone, and variable-count/size/placement structural supports optimized for feasible total construction cost. Earlier 5 × 5 ft cells, mandatory installed doors and fixed-five-column proposals are historical comparators only. Legal site rights, structural engineering, physical interfaces, safety and cost superiority remain unverified. See the detailed design for constraints and exceptions.
+The design uses 4 × 4 ft (16 sq ft) planning cells, optional interchangeable walls and doors on eligible edges, adaptable rooms and paths, adjoining site-planning cells, variable requested floors and basements, a central stair/lift/slide zone, and variable-count/size/placement structural supports optimized for feasible total construction cost. Legal site rights, structural engineering, physical interfaces, safety and cost superiority remain unverified. See the detailed design for constraints and exceptions.
 
 ## Proprietary business assets
 
@@ -29,4 +27,3 @@ The active v16 workspace is limited to the listed candidates. Independent non-Ga
 - Require independent engineering, legal, safety, prior-art and matched-baseline evaluation before any claim of construction readiness or technical advantage. Publication is not a patent application or approval to construct.
 - Canonical remains [v15.5 / GSL v45.1](../../canonical/current/README.md). The [future complete v16 evaluation note](../FUTURE_V16_NONCANONICAL_DESIGN_NOTE.md) is separate planning. Any canonical successor requires a complete independently reviewed five-file source set, no-loss reconciliation and explicit authorized admission.
 
-No canonical release, prior-version semantics, LICENSE, deployment restrictions or economic terms are changed by the workspace cleanup.

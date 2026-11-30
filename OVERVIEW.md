@@ -29,7 +29,7 @@ This repository is primarily a **specification and research repository**, not an
 |---|---|
 | Five canonical source texts | The current controlling design baseline: User, System, Technical, Annexure and Theories |
 | Whole-release candidates | Complete proposed successor source sets; noncanonical until separately admitted |
-| Design deltas | Smaller proposals, technical additions, research, source extracts and recovery records |
+| Design deltas | Smaller proposals, technical additions, research and source extracts |
 | Reader guides | Explanations and navigation aids; they do not replace controlling source text |
 
 ## Universal design and applied housing candidate

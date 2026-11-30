@@ -2,12 +2,12 @@
 
 **Status:** NONCANONICAL WORKING DESIGN. Garden v15.5 remains canonical; no file here grants authority or self-admission.
 
-## Consolidated scientific discovery research (2026-10-10)
+## Scientific discovery research
 
 **Start with the consolidated scientific-discovery research:**
 
 - [Unified Scientific Discovery Theory](G15_10_UNIFIED_SCIENTIFIC_DISCOVERY_THEORY.md) — **primary** noncanonical research synthesis; centers coverage-guided consequence discovery (CGCD-001), now incorporates ABSTRACT-002 + H1 hardening, a worked thermal/controller-latency bound (§§10–11), and the frozen GSH-001 search policy (§12), including initial STATE/RULE/RELATION templates and the four-arm benchmark; preserves PHY-XFER as a supporting mechanism, corrects prior claims and defines controlled evaluation.
-- [All Scientific Ideas Register](G15_10_ALL_SCIENTIFIC_IDEAS_REGISTER.md) — **single** inventory of 132 historical entries (100 template cells + 22 transfer candidates + 10 applied ideas), with overlap warnings and zero validated novelty/advantage.
+- [All Scientific Ideas Register](G15_10_ALL_SCIENTIFIC_IDEAS_REGISTER.md) — **single** inventory of 132 research entries (100 template cells + 22 transfer candidates + 10 applied ideas), with overlap warnings and zero validated novelty/advantage.
 
 The original 70 toy passes do not validate physical-domain hypotheses. No candidate is canonically admitted, and v15.5 remains canonical.
 

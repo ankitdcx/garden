@@ -30,7 +30,7 @@ Do not rely on a search snippet, table of contents or introductory excerpt. Larg
 | [Technical §12.24, lines 7071–7084](canonical/current/Garden_Technical_v15.5_FULL_2026-09-12.txt#L7071-L7084) | Unvalidated local inference and media efficiency targets; benchmark required. |
 | [Canonical guide](canonical/current/README.md) | User, System, Technical, Annexure and Theories; inspect all applicable contracts and qualifications. |
 | [Full successor candidates](canonical/candidates/README.md) | v15.6 and v15.7 working editions; not independent additive gains. |
-| [All design deltas](design_deltas/README.md) | v15.6 through v16, cross-version ownership map, consolidation and recovery indexes. |
+| [All design deltas](design_deltas/README.md) | v15.6 through v16, candidate specifications and ownership map. |
 | [Design status map](VERSION_HISTORY.md) and [LICENSE](LICENSE) | Status, rights and restrictions. |
 
 Raw text:

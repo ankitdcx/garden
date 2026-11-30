@@ -1,6 +1,6 @@
-# v15.9 historical review and closure materials
+# v15.9 review and closure materials
 
-**Historical/noncanonical working candidate.** This folder contains P001–P037 review material and selected source-level closure clauses. It contains no JSON files; its materials are already readable Markdown or text.
+**Noncanonical working candidate.** This folder contains P001–P037 review material and selected source-level closure clauses.
 
 Start with [delta from v15.8](DELTA_FROM_v15.8.md) and [P001–P037 consolidated review source](P001_P037_CONSOLIDATED_REVIEW_SOURCE.txt). The source-specific closure clauses are:
 - [User](USER_REVIEWED_CLOSURE_CLAUSES.md)

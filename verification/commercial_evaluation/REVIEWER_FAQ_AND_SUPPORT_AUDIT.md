@@ -46,7 +46,7 @@ If retrieval is capped near 400 lines, split these requests into shorter ranges.
 
 | Question | Accurate answer / required fix or evidence |
 |---|---|
-| Is Garden a working AGI or ready-to-deploy infrastructure product? | No such implementation or production qualification is established. Historical implementation material and narrow synthetic controls exist; they do not establish a complete current runtime. See the [version map](../../VERSION_HISTORY.md). A source-bound component pilot is a separate undertaking. |
+| Is Garden a working AGI or ready-to-deploy infrastructure product? | No such implementation or production qualification is established. Narrow synthetic controls do not establish a complete current runtime. See the [version map](../../VERSION_HISTORY.md). A source-bound component pilot is a separate undertaking. |
 | Are the named architectures six independent products? | No. Theories §§8.1–8.5 describes integrated profiles/instantiations. Evaluate their contributions separately where feasible, retaining dependencies and shared costs. |
 | Does a heartbeat, BFT quorum, token or CBF establish safety or energy efficiency? | No. The 5.5 kHz, 181.8 μs cycle, 150 μs deadline, <5 μs jitter and 100 ms look-ahead are reference design values. Authorization eligibility is not physical safety proof. Timing, models, sensors, faults, worst-case execution, independent tests and applicable certification remain required. No claim of ASIL/SIL certification. |
 | Can a 5% computation reduction be equated with a 5% electricity saving? | No. Measure wall energy, idle power, utilization, dynamic cooling/power delivery, workload displacement, rebound and incremental overhead at matched service quality. |
@@ -71,19 +71,3 @@ For each claim report the exact source revision and span, design status, evidenc
 
 A useful prompt: "Evaluate Garden independently using this FAQ and its linked primary source spans. Verify the crore conversion first. Reproduce the tests and distinguish design, conditional arithmetic, toy measurements, actual performance and commercial rights. Identify what is differentiated versus prior art, what is missing, realistic pilots and a buyer-specific valuation or why valuation is not supportable. Report retrieval limitations and any contrary evidence."
 
-## 5. Supporting-material audit receipt — 2026-11-30
-
-Scope: documentation/navigation and commercial support, not a new semantic certification of canonical or candidate designs.
-
-| Check | Result |
-|---|---|
-| Recursive Git tree | 155 tracked blobs; response not truncated |
-| Markdown retrieval and path scan | 117 Markdown files retrieved (one transient error recovered by retry); no missing current-tree destinations detected in inline local Markdown links outside fenced code, including current-branch GitHub blob/tree links |
-| Pinned historical references | 32 distinct path/ref combinations checked across five historical commits; all paths present; GitHub PRs 95 and 104 accessible. Intentional historical links are not broken merely because files were removed from main. |
-| External Markdown bibliography links encountered | Berkeley proof-carrying-code page and RFC 9162 accessible at review time; the former is marked out of date and the latter is Experimental. Both are comparison references, not Garden qualification. |
-| JSON support metadata | All 10 JSON files parsed; 15 canonical/current-edition role paths and declared byte counts matched Git tree metadata. This is not an independent SHA-256 replay. |
-| Referenced source sections | Canonical Theories and Technical ranges reopened; reference architecture, optimization chain and efficiency-target content confirmed. Key linked Markdown heading anchors checked by inspection, not an exhaustive renderer-level fragment test. |
-| Economic arithmetic | Unit conversion, facility threshold, single-site examples and published scaling/discounted scenarios checked; no factor-of-ten error in the repository models. |
-| Context and status | Commercial supporting files reviewed for overclaiming, price ambiguity, evidence scope and canonical/candidate separation. Clarifications made; unrelated historical context was not deleted or silently rewritten. |
-
-Limitations: connector-based inspection, not a local Git clone (network access in the execution environment was unavailable). The existing Python structural verifier was inspected but not replayed in this audit. The path scan does not prove that all bare URLs, arbitrary inline code references, fragments, future external resources, source semantics or claims are correct. Non-Markdown design text was not exhaustively reread, and no external novelty, legal, tax, production, safety or hardware validation was performed. No canonical or candidate design files or LICENSE terms are changed by this patch.

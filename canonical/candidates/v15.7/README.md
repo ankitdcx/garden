@@ -25,8 +25,4 @@ These amendments preserve existing topology and authority boundaries. They expli
 
 No claim of complete GSL semantic closure, independent qualification or implementation follows from these candidate amendments.
 
-The [edition manifest](EDITION_MANIFEST.json) binds the five current files and identifies the historical edition. Its role-sorted root uses the canonical source-manifest encoding. Only the Theories file differs from the pinned historical set.
-
-## Historical reference resolution
-
-The [edition manifest](EDITION_MANIFEST.json) identifies the candidate source bytes. Retired source paths are provenance references, not current executable dependencies. Publication does not establish implementation, proof or admission.
+The [edition manifest](EDITION_MANIFEST.json) binds the five current source files using a role-sorted source root. Publication does not establish implementation, proof or admission.

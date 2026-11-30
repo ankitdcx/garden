@@ -1,6 +1,6 @@
 # Garden design deltas — navigation
 
-**Status:** materials in this directory are noncanonical unless a separate admission record says otherwise. These folders contain incremental proposals, research, source extracts, recovery records and navigation indexes—not complete canonical releases.
+**Status:** materials in this directory are noncanonical unless a separate admission record says otherwise. These folders contain incremental proposals, research, source extracts and navigation indexes—not complete canonical releases.
 
 Start with:
 - [Whole-release candidates](../canonical/candidates/README.md) — complete five-file successor working sets.
@@ -14,8 +14,8 @@ Start with:
 | Folder | Main content | Recommended entry |
 |---|---|---|
 | [v15.6](v15.6/) | GSL, governance, engineering, knowledge and successor-process candidates; supporting source records | [Folder index](v15.6/README.md) |
-| [v15.7](v15.7/) | Additive cognitive, TRACE, human and event-routing candidate work; candidate index consolidated into Markdown | [Folder index](v15.7/README.md) · [candidate register](v15.7/V15.7_CANDIDATE_REGISTER.md) |
-| [v15.8](v15.8/) | Source-labelled additions and recovery material; already text-based | [Folder index](v15.8/README.md) |
+| [v15.7](v15.7/) | Additive cognitive, TRACE, human and event-routing candidate work; candidate index | [Folder index](v15.7/README.md) · [candidate register](v15.7/V15.7_CANDIDATE_REGISTER.md) |
+| [v15.8](v15.8/) | Source-specific design additions | [Folder index](v15.8/README.md) |
 | [v15.9](v15.9/) | P001–P037 review material and selected source-level closure clauses; already text-based | [Folder index](v15.9/README.md) |
 | [v15.9.1](v15.9.1/) | GCSC, SAL and SAC source extracts and semantic patches; already text-based | [Folder index](v15.9.1/README.md) |
 | [v15.10](v15.10/) | Generative design, semantic-kernel and reconstruction ideas, theory discovery, Tree Core, retention and scientific research | [Guide](v15.10/README.md) |

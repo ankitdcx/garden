@@ -16,7 +16,7 @@
 - **V1511-SHR-001 — Search-History Resilience** — retained under `shr/`.
 - **Coupled Transitions and Responsibility Preservation** — revision 1.0, 2026-09-22; retained under `GARDEN_v15.11_TRANSITION_AND_RESPONSIBILITY_CANDIDATE.md`.
 
-## Later candidates / revisions recovered from chats
+## Additional candidate directions
 
 These are preserved as candidate directions/status records when an exact standalone source was not available in the retained project files. Do not invent missing schemas or claim admission.
 

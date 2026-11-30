@@ -1,6 +1,6 @@
-# v15.8 historical candidate materials
+# v15.8 candidate materials
 
-**Historical/noncanonical.** This folder contains source-labelled additions and recovery material from the v15.8 candidate period. It contains no JSON files; its source materials are already readable Markdown text.
+**Noncanonical.** This folder contains source-specific design additions.
 
 Start with [delta from v15.7](DELTA_FROM_v15.7.md), then consult the source-specific additions:
 - [User additions](USER_ADDED_CLAUSES.md)
