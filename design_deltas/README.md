@@ -13,7 +13,7 @@ Start with:
 
 | Folder | Main content | Recommended entry |
 |---|---|---|
-| [v15.6](v15.6/) | GSL, governance, engineering, knowledge and successor-process candidates; JSON source records consolidated into Markdown | [Folder index](v15.6/README.md) · [consolidation audit](v15.6/CONSOLIDATION_AUDIT_2026-11-18.md) |
+| [v15.6](v15.6/) | GSL, governance, engineering, knowledge and successor-process candidates; supporting source records | [Folder index](v15.6/README.md) |
 | [v15.7](v15.7/) | Additive cognitive, TRACE, human and event-routing candidate work; candidate index consolidated into Markdown | [Folder index](v15.7/README.md) · [candidate register](v15.7/V15.7_CANDIDATE_REGISTER.md) |
 | [v15.8](v15.8/) | Source-labelled additions and recovery material; already text-based | [Folder index](v15.8/README.md) |
 | [v15.9](v15.9/) | P001–P037 review material and selected source-level closure clauses; already text-based | [Folder index](v15.9/README.md) |

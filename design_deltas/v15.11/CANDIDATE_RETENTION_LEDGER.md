@@ -1,6 +1,6 @@
 # Garden v15.11 — Candidate Retention Ledger
 
-**Purpose:** preserve candidate ideas recovered from September–October 2026 project chats and retained source material without falsely admitting them. A ledger entry is not canonical status, proof, implementation or certification.
+**Purpose:** index the candidate requirements and their admission boundaries. A ledger entry is not canonical status, proof, implementation or certification.
 
 ## New v15.11 additive candidates (2026-10-08)
 

@@ -30,7 +30,7 @@ It is not an implemented safety guarantee. The 54 cases are test specifications;
 
 This is an additive candidate for the v15.10 working design's v15.11 successor. It is not a complete v15.11 source release. The repository's only canonical source remains Garden v15.5 in `canonical/current/`. The v15.7 five-file candidate is retained separately; no selected-candidate pointer is present in the current tree.
 
-The earlier [v15.11 pending-candidate ledger snapshot](https://github.com/ankitdcx/garden-main/blob/2d86894cbde364706463a3658f43dea41dcc0b6f/design_deltas/v15.11/PENDING_CANDIDATES_2026-09-20.md) was associated with [PR #95](https://github.com/ankitdcx/garden-main/pull/95), which closed without merging. That snapshot is not present in the current tree. RCC supplements its admission, assurance, authority and evolution themes; no prior candidate is removed, superseded or silently admitted. This directory is not an exhaustive candidate index.
+RCC supplements admission, assurance, authority and evolution themes. No other candidate is superseded or admitted by this specification.
 
 ## 2026-10-09 reconciliation
 
