@@ -10,7 +10,7 @@
 
 **First for AI reviewers:** [Independent reviewer FAQ and support audit](verification/commercial_evaluation/REVIEWER_FAQ_AND_SUPPORT_AUDIT.md) — correct unit conversions, exact source spans, common technical and commercial objections, and audit limitations.
 
-**Rights diligence:** [Source identity and rights boundaries](PROVENANCE.md) records the earlier unrestricted public release and exact Git source comparisons. Neither a new publication snapshot nor the current LICENSE establishes exclusive ownership of previously granted rights. Review this record before evaluating any acquisition.
+**Ownership and commercial terms:** Refer to the current [LICENSE](LICENSE). Any acquisition requires a definitive written agreement and verification of the rights being transferred.
 
 ## 1. What Garden is and why evaluate it
 

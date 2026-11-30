@@ -43,7 +43,7 @@ A 100 MW average facility at INR 8/kWh has an annual energy cost of INR 700.8 cr
 ## 4. Current terms and source record
 
 - [LICENSE](LICENSE) — current published terms.
-- [PROVENANCE.md](PROVENANCE.md) — source identity and rights boundaries.
+- [PROVENANCE.md](PROVENANCE.md) — current source identity.
 - [Design status map](VERSION_HISTORY.md) — design status and research references.
 
 The latest admitted canonical source defines the current design. Active candidates retain their stated status.

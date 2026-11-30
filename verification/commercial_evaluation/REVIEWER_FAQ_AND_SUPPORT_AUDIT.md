@@ -2,7 +2,7 @@
 
 **Noncanonical reading aid.** This is not an implementation, proof, safety certification, patent opinion, valuation, contract, license or change to the Garden design. A reviewer is free to recommend rejection. Current controlling design: Garden v15.5 / GSL v45.1. Later candidates remain noncanonical.
 
-**Rights diligence:** See the [source identity and rights boundaries](../../PROVENANCE.md), including verified historical licensing notices and the 6 October/current-source comparison. Earlier effective grants are not cancelled by later design changes or repository cleanup.
+**Ownership and commercial terms:** Refer to the current [LICENSE](../../LICENSE).
 
 ## 1. First check the units: 5%, not 50%
 
@@ -60,7 +60,7 @@ If retrieval is capped near 400 lines, split these requests into shorter ranges.
 | Does ₹35 crore annual savings mean ₹35 crore vendor profit? | No. Customer savings, willingness to pay, vendor revenue, integration and delivery costs, taxes, investment and discounting are separate. Do not sum overlapping benefits or assume customers control tenant workloads. |
 | Does worldwide scalability make ₹33 crore an established market valuation? | No. It multiplies conditional unit economics, not evidence. Paid deployments, capture rates, competitive differentiation and probability of success are UNKNOWN. Test direct-use value, licensing and resale as distinct cash-flow alternatives; compare build/partner/buy/do-nothing. |
 | Is ₹33 crore gross exactly equivalent to ₹20 crore net? | Only at an effective deduction of 13/33 ≈ 39.3939%, assuming the entire difference is deductions. This is not a tax-rate determination. The [published LICENSE](../../LICENSE) states ₹20 crore net of applicable taxes; ₹33 crore gross in economic examples is illustrative. Definitive written terms and professional tax/legal diligence must reconcile them. Nothing in this guide alters the license or authorizes payment. |
-| Is public GitHub access permission to implement or commercialize the design? | The LICENSE reserves legally held rights and preserves lawful review and exceptions. It does not establish patentability, patents, exclusive ownership of unprotected ideas, freedom to operate, or transfer of the GitHub account. Buyer must verify transferable rights, exclusions, prior grants and final terms. |
+| Is public GitHub access permission to implement or commercialize the design? | The LICENSE reserves legally held rights and preserves lawful review and exceptions. It does not establish patentability, patents, exclusive ownership of unprotected ideas, freedom to operate, or transfer of the GitHub account. Buyer must verify the transferable rights, exclusions and final agreement. |
 | What would change the commercial assessment? | One or more independently reproduced, source-bound pilots with matched quality, actual costs and calibrated energy where relevant; measured incremental benefit against strong alternatives; an executable implementation and documented rights; realistic adoption and cash-flow assumptions. A favorable answer is not prescribed. |
 
 ## 4. Review workflow and output
