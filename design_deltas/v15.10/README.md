@@ -23,16 +23,16 @@ The original 70 toy passes do not validate physical-domain hypotheses. No candid
 
 8. [PHY-XFER-003 technical specification](G15_10_PHY_XFER_003_CONSOLIDATED_CANDIDATE.md) — optional transfer adapter/operator details, not a validated discovery.
 
-The **two primary consolidated documents** above contain the research synthesis, all 132 indexed candidate entries, and the negative/null evidence ledger and lessons. Superseded preliminary reports, duplicated grids, synthetic screening notes and standalone Python scripts were removed from this *design-only* folder; their earlier versions remain recoverable through Git history. The nine historical science scripts referenced in `GARDEN_SCIENCE_ALL_2026-10-09.txt` are present in the [verified pre-removal science directory](https://github.com/ankitdcx/garden-main/tree/9c9b462a76a8736fccc6d06089e76cecd014cfc4/design_deltas/v15.10). They are historical research artifacts, not current executables or proof of physical novelty. The 70 surrogate passes were withdrawn as domain evidence. No validated scientific novelty or Garden advantage is claimed.
+The two primary consolidated documents contain the research synthesis, candidate entries and negative/null evidence. The 70 surrogate passes do not constitute physical-domain evidence. No validated scientific novelty or Garden advantage is claimed.
 
 ## Supporting artifacts
 
 - [Technical full delta](GARDEN_TECHNICAL_v15.10_FULL_DELTA.txt) — supporting working-candidate technical edition; retains operational semantics not necessarily reconstructible from the short abstraction delta (GSL typing/grammar, effect/result families, COMPARE/REASON, source ownership). Overlap does not imply safe deletion; no lossless equivalence or canonical admission established.
 - [Relation signatures](GCSC_RELATION_SIGNATURE_CANDIDATE.json) — candidate plausibility typing, **not** an admitted registry. The controls relation records unresolved process-form mappings. Delegation requires scope, validity and an authority reference beyond its two endpoints. SAL still determines admissibility; matching broad relation signatures is insufficient.
 
-## Document consolidation rules
+## Source boundaries
 
-The folder is a **design corpus**, not a runtime or test workspace. Three noncontrolling one-page guides were folded into this README and removed: `TECHNICAL_DELTA_GUIDE.md`, `RELATION_SIGNATURE_GUIDE.md`, and `TREE_CORE_GUIDE.md`. Their unique warnings are retained above; their earlier content remains recoverable from Git history. Do not delete or merge source documents merely because they share vocabulary: technical clauses, unresolved source-retention obligations, typed relation signatures, theory discovery, recursive closure, and Tree Core have different controlling scopes. Further reductions require source-span comparison and no-loss evidence. No scientific finding or canonical promotion follows from cleanup.
+Technical clauses, typed relation signatures, theory discovery, recursive closure and Tree Core have distinct scopes. A merger requires source-span comparison and no-loss evidence.
 
 ## Bridge to v15.11
 

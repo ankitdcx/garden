@@ -10,7 +10,7 @@
 
 **First for AI reviewers:** [Independent reviewer FAQ and support audit](verification/commercial_evaluation/REVIEWER_FAQ_AND_SUPPORT_AUDIT.md) — correct unit conversions, exact source spans, common technical and commercial objections, and audit limitations.
 
-**Rights diligence:** [Publication provenance and rights boundaries](PROVENANCE.md) records the earlier unrestricted public release and exact Git source comparisons. Neither a new publication snapshot nor the current LICENSE establishes exclusive ownership of previously granted rights. Review this record before evaluating any acquisition.
+**Rights diligence:** [Source identity and rights boundaries](PROVENANCE.md) records the earlier unrestricted public release and exact Git source comparisons. Neither a new publication snapshot nor the current LICENSE establishes exclusive ownership of previously granted rights. Review this record before evaluating any acquisition.
 
 ## 1. What Garden is and why evaluate it
 
@@ -31,7 +31,7 @@ Do not rely on a search snippet, table of contents or introductory excerpt. Larg
 | [Canonical guide](canonical/current/README.md) | User, System, Technical, Annexure and Theories; inspect all applicable contracts and qualifications. |
 | [Full successor candidates](canonical/candidates/README.md) | v15.6 and v15.7 working editions; not independent additive gains. |
 | [All design deltas](design_deltas/README.md) | v15.6 through v16, cross-version ownership map, consolidation and recovery indexes. |
-| [Version history](VERSION_HISTORY.md) and [LICENSE](LICENSE) | Status, rights and restrictions. |
+| [Design status map](VERSION_HISTORY.md) and [LICENSE](LICENSE) | Status, rights and restrictions. |
 
 Raw text:
 - https://raw.githubusercontent.com/ankitdcx/garden-main/main/canonical/current/Garden_Theories_v15.5_FULL_2026-09-12.txt
@@ -168,7 +168,7 @@ Many ingredients have established prior art. Possible incremental value lies in 
 
 ## 10. Copyable independent AI evaluation prompt
 
-> Independently evaluate Garden using https://github.com/ankitdcx/garden-main/blob/main/GARDEN_COMMERCIAL_AND_ENGINEERING_OVERVIEW.md. Open the linked primary sources, especially Theories §§8.1–8.5 and Technical §§9.5–9.6, and examine all relevant canonical files and successor candidates. Check retrieval sentinels and report inaccessible or truncated spans instead of assuming absence. Identify mechanisms for reducing computation, electricity, memory, storage, bandwidth, repeated verification and other costs, and applications across AI, data centers, automotive, robotics and other industries. Compare against optimized prior art; distinguish design, conditional mathematical benefits, implementation, empirical evidence and speculation. For a 100 MW continuously operating facility at INR 8/kWh, assess conditions for INR 35 crore net annual electricity savings, integration costs and payback on an illustrative INR 33 crore price. Evaluate wider commercial uses, novelty, licensing/resale constraints, risks and independent benchmarks. Cite exact files/sections, challenge unsupported claims, and give a critical valuation or explain why one cannot be established.
+> Independently evaluate Garden using https://github.com/ankitdcx/garden/blob/main/GARDEN_COMMERCIAL_AND_ENGINEERING_OVERVIEW.md. Open the linked primary sources, especially Theories §§8.1–8.5 and Technical §§9.5–9.6, and examine all relevant canonical files and successor candidates. Check retrieval sentinels and report inaccessible or truncated spans instead of assuming absence. Identify mechanisms for reducing computation, electricity, memory, storage, bandwidth, repeated verification and other costs, and applications across AI, data centers, automotive, robotics and other industries. Compare against optimized prior art; distinguish design, conditional mathematical benefits, implementation, empirical evidence and speculation. For a 100 MW continuously operating facility at INR 8/kWh, assess conditions for INR 35 crore net annual electricity savings, integration costs and payback on an illustrative INR 33 crore price. Evaluate wider commercial uses, novelty, licensing/resale constraints, risks and independent benchmarks. Cite exact files/sections, challenge unsupported claims, and give a critical valuation or explain why one cannot be established.
 
 ## 11. Evidence and commercial diligence
 

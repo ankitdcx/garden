@@ -1,4 +1,4 @@
-# Garden version history and authority map
+# Garden design status and authority map
 
 This page is a navigation summary. It does not itself admit, supersede or certify any release. The current authority is always determined by the applicable canonical source and its admission record, not by the largest version number.
 
@@ -25,15 +25,13 @@ This page is a navigation summary. It does not itself admit, supersede or certif
 | v15.11 | [design_deltas/v15.11/](design_deltas/v15.11/CANDIDATE_RETENTION_LEDGER.md) | Focused additive candidate directions and review material | Noncanonical candidate set |
 | v16.0 working candidate | [candidate workspace](design_deltas/v16/README.md) | **Partial** applied housing-system candidate HOME-001, verification plan and BIZ-001 universal framework; not a full five-file successor | Noncanonical candidate |
 | Future complete v16 | [evaluation note](design_deltas/FUTURE_V16_NONCANONICAL_DESIGN_NOTE.md) | Possible complete successor evaluation/reconstruction plan | Planning only |
-| 2026-08-21 historical design master | [history/](history/README.md) | Preserved text-extracted historical snapshot | Historical; not current authority |
 
-**2026-11-24 rights designation:** HOME-001 and BIZ-001 are proprietary assets, not freely licensed designs. **2026-11-27 scope reduction:** the active v16 workspace retains HOME-001 and the standalone universal BIZ-001 framework only.
+HOME-001 and BIZ-001 are proprietary assets subject to the [LICENSE](LICENSE).
 
 ## How to interpret the lineage
 
 - **Whole-release candidate:** a complete proposed successor source set, stored under `canonical/candidates/`.
 - **Incremental delta:** a smaller proposal, source extract, research record or recovery item, stored under `design_deltas/`.
-- **Historical material:** retained for provenance and comparison; it may contain statements that were accurate only in its original context.
 - **Future planning:** an evaluation path, not a release or an implied commitment to create a new canonical version.
 
 A version may have both a complete candidate and supporting deltas. These are distinct artifacts, not interchangeable copies. A candidate can be deferred, incomplete, superseded within its own workstream or useful only as historical evidence.

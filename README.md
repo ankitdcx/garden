@@ -4,12 +4,6 @@ Garden is a continuously evolving specification for governed intelligence: repre
 
 **Current authoritative design: Garden v15.5 / GSL v45.1 (2026-09-12).** The five canonical source texts and their [identity manifest](canonical/current/SOURCE_MANIFEST.json) are the controlling design. Later candidates are research or proposed improvements until separately admitted.
 
-## Originator's development statement
-
-Garden is my personal, continuously evolving design project. I work on it in my private time and revise it as my understanding improves.
-
-**The current published design and current [LICENSE](LICENSE) represent my position today.** Earlier drafts and policy proposals do not define today's design. As of 30 November 2026, I have no evidence of an independent reading of the complete earlier design; GitHub reports zero public forks and zero stars.
-
 ## 1. Current design
 
 | Source | Purpose |
@@ -49,8 +43,8 @@ A 100 MW average facility at INR 8/kWh has an annual energy cost of INR 700.8 cr
 ## 4. Current terms and source record
 
 - [LICENSE](LICENSE) — current published terms.
-- [PROVENANCE.md](PROVENANCE.md) — source and publication record.
-- [Version map](VERSION_HISTORY.md) — design status and research references.
+- [PROVENANCE.md](PROVENANCE.md) — source identity and rights boundaries.
+- [Design status map](VERSION_HISTORY.md) — design status and research references.
 
 The latest admitted canonical source defines the current design. Active candidates retain their stated status.
 

@@ -2,7 +2,7 @@
 
 **Noncanonical reading aid.** This is not an implementation, proof, safety certification, patent opinion, valuation, contract, license or change to the Garden design. A reviewer is free to recommend rejection. Current controlling design: Garden v15.5 / GSL v45.1. Later candidates remain noncanonical.
 
-**Rights diligence:** See the [publication provenance and rights record](../../PROVENANCE.md), including verified historical licensing notices and the 6 October/current-source comparison. Earlier effective grants are not cancelled by later design changes or repository cleanup.
+**Rights diligence:** See the [source identity and rights boundaries](../../PROVENANCE.md), including verified historical licensing notices and the 6 October/current-source comparison. Earlier effective grants are not cancelled by later design changes or repository cleanup.
 
 ## 1. First check the units: 5%, not 50%
 
@@ -73,7 +73,7 @@ A useful prompt: "Evaluate Garden independently using this FAQ and its linked pr
 
 ## 5. Supporting-material audit receipt — 2026-11-30
 
-Reviewed tree before this documentation patch: [487e2d81](https://github.com/ankitdcx/garden-main/tree/487e2d81f575cedf16b9053ce4e5435cda37fb7b). Scope: documentation/navigation and commercial support, not a new semantic certification of canonical or candidate designs.
+Scope: documentation/navigation and commercial support, not a new semantic certification of canonical or candidate designs.
 
 | Check | Result |
 |---|---|

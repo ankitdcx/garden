@@ -30,7 +30,6 @@ This repository is primarily a **specification and research repository**, not an
 | Five canonical source texts | The current controlling design baseline: User, System, Technical, Annexure and Theories |
 | Whole-release candidates | Complete proposed successor source sets; noncanonical until separately admitted |
 | Design deltas | Smaller proposals, technical additions, research, source extracts and recovery records |
-| Historical archive | Earlier source material preserved for comparison and provenance |
 | Reader guides | Explanations and navigation aids; they do not replace controlling source text |
 
 ## Universal design and applied housing candidate
@@ -73,4 +72,4 @@ The five canonical documents are large. Read them by their own headings and stab
 
 The presence of a specification does not prove that its requirements are complete, mutually consistent, formally proved, implemented or empirically satisfied. A successful hash check proves byte identity only. A candidate is not canonical because it is newer, more detailed or has received positive reviews.
 
-For the version lineage, see [VERSION_HISTORY.md](VERSION_HISTORY.md).
+For design status and scope, see [VERSION_HISTORY.md](VERSION_HISTORY.md).
