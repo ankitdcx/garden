@@ -1,0 +1,58 @@
+{
+  "schema": "GardenV1511CandidateManifest/v1",
+  "candidate_id": "V1511-REP-001",
+  "title": "Representation Escape Principle",
+  "status": "ADDITIVE_NONCANONICAL_CANDIDATE",
+  "canonical_effect": "NONE",
+  "base_sha": "781e58de103e2f052c33f9be57cc5a21f089e8e0",
+  "invariants": [
+    "REPESC-001",
+    "REPESC-002",
+    "REPESC-003",
+    "REPESC-004",
+    "REPESC-005",
+    "REPESC-006",
+    "REPESC-007",
+    "REPESC-008",
+    "REPESC-009"
+  ],
+  "contracts": [
+    "RepresentationPortfolio",
+    "RepresentationCoverageProfile"
+  ],
+  "tests": [
+    "TEST-REPESC-001",
+    "TEST-REPESC-002",
+    "TEST-REPESC-003",
+    "TEST-REPESC-004",
+    "TEST-REPESC-005",
+    "TEST-REPESC-006",
+    "TEST-REPESC-007",
+    "TEST-REPESC-008",
+    "TEST-REPESC-009",
+    "TEST-REPESC-010",
+    "TEST-REPESC-011"
+  ],
+  "dependencies": [
+    "existing epistemic status semantics",
+    "existing hard constitutional gates"
+  ],
+  "nonclaims": [
+    "portfolio completeness",
+    "all meta-layers checked",
+    "unbounded representation discovery",
+    "automatic authority"
+  ],
+  "openrouter_calls": "NONE_USER_PAUSE_PRESERVED",
+  "revision": "1.1",
+  "candidate_document": {
+    "path": "GARDEN_v15.11_REP_RECONCILED_CANDIDATE.md",
+    "sha256": "58b29adfa71a75f5e41460540dcb2567b03f87dfd69c4c44bccd55cfbfe1e207"
+  },
+  "legacy_aliases": {
+    "resolution": "source-qualified only",
+    "source_section": 11
+  },
+  "synthetic_replay_evidence": "REPORTED_IN_SOURCE_COMPANION_UNAVAILABLE_IN_PACKAGE",
+  "integrated_conformance": "NOT_VERIFIED"
+}
