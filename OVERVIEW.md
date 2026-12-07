@@ -28,6 +28,7 @@ This repository is primarily a **specification and research repository**, not an
 | Artifact | What it is for |
 |---|---|
 | Five canonical source texts | The current controlling design baseline: User, System, Technical, Annexure and Theories |
+| Historical design archive | Earlier standalone source; noncanonical, retained for comparison and recovery |
 | Whole-release candidates | Complete proposed successor source sets; noncanonical until separately admitted |
 | Design deltas | Smaller proposals, technical additions, research and source extracts |
 | Reader guides | Explanations and navigation aids; they do not replace controlling source text |
@@ -73,3 +74,7 @@ The five canonical documents are large. Read them by their own headings and stab
 The presence of a specification does not prove that its requirements are complete, mutually consistent, formally proved, implemented or empirically satisfied. A successful hash check proves byte identity only. A candidate is not canonical because it is newer, more detailed or has received positive reviews.
 
 For design status and scope, see [VERSION_HISTORY.md](VERSION_HISTORY.md).
+
+## Historical reference
+
+The [historical design archive](history/README.md) retains the complete August 21, 2026 Revision 2 standalone master, including the former 50-module architecture. Read it for historical context and recovery only; compare any proposed reuse against the current five-file baseline and applicable candidates.

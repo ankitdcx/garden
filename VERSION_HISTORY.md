@@ -15,6 +15,7 @@ This page is a navigation summary. It does not itself admit, supersede or certif
 
 | Version / period | Repository location | Artifact class | Status |
 |---|---|---|---|
+| 2026-08-21 R2 | [Historical archive](history/README.md) | Complete standalone master (50-module architecture) | Historical, noncanonical today |
 | v15.5 | [canonical/current/](canonical/current/) | Five-file source release | **Current canonical** |
 | v15.6 | [complete candidate](canonical/candidates/v15.6/README.md) · [supporting deltas](design_deltas/v15.6/) | Five-file candidate plus incremental supporting work | Noncanonical candidate |
 | v15.7 | [complete candidate](canonical/candidates/v15.7/README.md) · [supporting deltas](design_deltas/v15.7/) | Five-file candidate plus incremental supporting work | Noncanonical candidate |
@@ -30,6 +31,7 @@ HOME-001 and BIZ-001 are proprietary assets subject to the [LICENSE](LICENSE).
 
 ## Document classes
 
+- **Historical design:** an immutable archived source, separate from current authority and successor candidates; see `history/`.
 - **Whole-release candidate:** a complete proposed successor source set, stored under `canonical/candidates/`.
 - **Incremental delta:** a smaller proposal, source extract or research record, stored under `design_deltas/`.
 - **Future planning:** an evaluation path, not a release or an implied commitment to create a new canonical version.

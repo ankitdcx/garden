@@ -45,3 +45,7 @@ HOME-001 and BIZ-001 are reserved proprietary assets; see the [v16 rights notice
 The new [v16 working candidate](v16/README.md) is a partial applied-systems proposal, not a canonically admitted successor; the [future complete-v16 plan](FUTURE_V16_NONCANONICAL_DESIGN_NOTE.md) remains a separate evaluation path.
 
 The v15.10 scientific research corpus is indexed in [GARDEN_SCIENCE_ALL_2026-10-09.txt](v15.10/GARDEN_SCIENCE_ALL_2026-10-09.txt). The v15.11 candidate set begins with its [retention ledger](v15.11/CANDIDATE_RETENTION_LEDGER.md).
+
+## Historical comparison source
+
+The [historical design archive](../history/README.md) preserves the August 21, 2026 Revision 2 master outside the candidate/delta structure. Use it for source recovery and comparison, not as an admitted dependency or substitute for exact predecessor sources.

@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from check_design import ROOT, verify_receipt, verify_release
+from check_design import ROOT, verify_receipt, verify_release, verify_history
 
 
 def paired_errors(both, first_only, second_only, neither):
@@ -108,6 +108,18 @@ class DesignCases(unittest.TestCase):
                         (target / p.name).symlink_to(p)
                 with self.assertRaisesRegex(ValueError, "source file set"):
                     verify_release(target)
+
+    def test_historical_source_identity(self):
+        verify_history()
+        with TemporaryDirectory() as folder:
+            target = Path(folder)
+            source = ROOT / "history"
+            (target / "MANIFEST.json").write_bytes((source / "MANIFEST.json").read_bytes())
+            with self.assertRaisesRegex(ValueError, "historical source file set"):
+                verify_history(target)
+            (target / "GARDEN_COMPLETE_STANDALONE_DESIGN_MASTER_2026-08-21_R2.txt").write_bytes(b"changed")
+            with self.assertRaisesRegex(ValueError, "historical source identity"):
+                verify_history(target)
 
     def test_progress_and_retry(self):
         state = ReminderCase()

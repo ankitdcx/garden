@@ -22,3 +22,6 @@
 
 **Ownership rule:** semantic authority stays with the named qualified source owner. An extension cannot create a new engine, right or source of authority through a link. Supersession requires an exact scoped owner decision, source hashes, impact closure and review. This map is not an atomic retention register.
 
+## Historical owner comparison
+
+The [historical design master](../history/README.md) retains former module and invariant definitions as source evidence for qualified comparisons. Historical numbering and names cannot assign current semantic ownership; any recovered proposal requires an explicit mapping, collision check and governed review.

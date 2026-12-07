@@ -54,6 +54,22 @@ def verify_release(directory):
     verify_receipt(json.loads(output), read_json(archive / "Garden_v15.5_ReferenceClosureReceipt_2026-09-12.json"))
 
 
+def verify_history(directory=ROOT / "history"):
+    manifest = read_json(directory / "MANIFEST.json")
+    require(manifest["schema"] == "GardenHistoricalArchive/v1", "historical manifest schema")
+    require(manifest["authority"] == "HISTORICAL_NONCANONICAL", "historical authority")
+    rows = manifest["artifacts"]
+    require(len(rows) == 1 and rows[0]["name"] == "GARDEN_COMPLETE_STANDALONE_DESIGN_MASTER_2026-08-21_R2.txt",
+            "historical source inventory")
+    require({p.name for p in directory.glob("*.txt")} == {r["name"] for r in rows},
+            "historical source file set")
+    row = rows[0]
+    data = (directory / row["name"]).read_bytes()
+    require(row["sha256"] == "71fd75db07e9acc52b623b2c1fb6907e84e8b1d0a24281aefb26f49d189873c5" and row["bytes"] == 707192,
+            "historical manifest identity")
+    require(len(data) == row["bytes"] and digest(data) == row["sha256"], "historical source identity")
+
+
 def verify_candidates():
     for version in ("v15.6", "v15.7"):
         directory = ROOT / "canonical/candidates" / version
@@ -113,9 +129,10 @@ def verify_paths():
 def main():
     verify_release(ROOT / "canonical/current")
     verify_candidates()
+    verify_history()
     verify_recovery()
     verify_paths()
-    print("PASS: canonical replay, edition identities, candidate metadata, recovered suffixes and document paths")
+    print("PASS: canonical replay, edition identities, candidate metadata, recovered suffixes, historical source identity and document paths")
 
 
 if __name__ == "__main__":
