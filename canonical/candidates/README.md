@@ -25,3 +25,7 @@ The similarly named [`design_deltas/v15.6`](../../design_deltas/v15.6/) and [`de
 Candidate edition manifests ([v15.6](v15.6/EDITION_MANIFEST.json), [v15.7](v15.7/EDITION_MANIFEST.json)) bind the five current source files. Any semantic comparison must record its exact inputs. Hash equality alone would not prove semantic equivalence, completeness, correctness or admission.
 
 A later version number, a selected-candidate pointer, positive review or successful local check does not make a candidate canonical.
+
+## Historical comparison source
+
+For earlier architecture and definition recovery, consult the [historical design archive](../../history/README.md). Do not treat it as a successor candidate or inherit its definitions without source-specific comparison and review.

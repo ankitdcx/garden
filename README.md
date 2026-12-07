@@ -28,6 +28,10 @@ All of the following remain noncanonical; inclusion does not mean the proposed m
 | Modular housing and universal design framework | [v16 partial candidate](design_deltas/v16/README.md) — [HOME-001](design_deltas/v16/GARDEN_HOME_001_CANDIDATE.md), [BIZ-001](design_deltas/v16/GARDEN_BIZ_001_FRAMEWORK.md) |
 | Cross-version research and source dependencies | [Design-delta index](design_deltas/README.md) · [Consolidation index](design_deltas/GARDEN_15X_NONCANONICAL_CONSOLIDATION_INDEX.md) |
 
+## Historical design archive
+
+The [historical archive](history/README.md) preserves the complete August 21, 2026 Revision 2 standalone design for lineage, recovery and comparison. It is noncanonical today; its original status labels are retained as historical text, not current authority.
+
 ## 3. Independent engineering and commercial evaluation
 
 | Start here | Purpose |
