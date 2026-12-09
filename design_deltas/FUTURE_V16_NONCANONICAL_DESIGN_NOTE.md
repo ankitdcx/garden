@@ -1,6 +1,6 @@
 # Garden v16 — noncanonical complete-successor design path
 
-**STATUS: NONCANONICAL EXPERIMENTAL PLANNING NOTE.** A [partial v16.0 working candidate](v16/README.md) now exists (applied design profiles and a GSL foundation upgrade), but **no complete v16 successor release exists by virtue of this note or that candidate**, and no candidate is canonically admitted. Canonical/current v15.5, LICENSE and economic terms remain unchanged.
+**STATUS: NONCANONICAL EXPERIMENTAL PLANNING NOTE.** A [partial v16.0 working candidate](v16/README.md) now exists (applied design profiles, mathematical discovery and adaptive representation/foundation research), but **no complete v16 successor release exists by virtue of this note or that candidate**, and no candidate is canonically admitted. Canonical/current v15.5, LICENSE and economic terms remain unchanged.
 
 **Goal:** a coherent possible successor built by selectively integrating independently qualified candidates while retaining every material predecessor obligation, exception, scope and unknown. Document format (five-file or equivalent structured form) is a design choice, not an admission rule.
 
@@ -20,7 +20,7 @@ Run GSK reconstruction on held-out predecessor obligations and exceptions. Requi
 4. REP + SHR: representation independence and historical search reuse.
 5. IDTD + RSDC: theory discovery and recursive compression.
 6. CEA / V1511-KR-001: **already a full specified candidate**, but still requires implementation, tests, adversarial review and admission qualification.
-7. [GSL foundation upgrade](v16/README.md#gsl-foundation-upgrade--six-pillars-cube-and-ring-2026-12-09): evaluate pillar-based gap detection, Cube state projection and Ring dependency-driven propagation against equivalent existing mechanisms; preserve typed semantics and admission gates.
+7. [Adaptive representation and foundation research — Revision 4](v16/GARDEN_V16_ADAPTIVE_REPRESENTATION_REV4.md): evaluate property coverage, operational congruence, verified task-driven representations and total costs against strong fixed baselines. The toy threshold selector failed its stated margin; keep it disabled for that workload. Foundation evolution remains separate research with no-loss migration and authorized admission.
 8. Other recovered directions only after owner collision/equivalence checks.
 
 This order is an evaluation preference, not a schedule or permission to skip prerequisite controls.
