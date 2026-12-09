@@ -1,6 +1,6 @@
 # Garden v16 — noncanonical complete-successor design path
 
-**STATUS: NONCANONICAL EXPERIMENTAL PLANNING NOTE.** A [partial v16.0 working candidate](v16/README.md) now exists (initial applied home-design profile HOME-001), but **no complete v16 successor release exists by virtue of this note or that candidate**, and no candidate is canonically admitted. Canonical/current v15.5, LICENSE and economic terms remain unchanged.
+**STATUS: NONCANONICAL EXPERIMENTAL PLANNING NOTE.** A [partial v16.0 working candidate](v16/README.md) now exists (applied design profiles and a GSL foundation upgrade), but **no complete v16 successor release exists by virtue of this note or that candidate**, and no candidate is canonically admitted. Canonical/current v15.5, LICENSE and economic terms remain unchanged.
 
 **Goal:** a coherent possible successor built by selectively integrating independently qualified candidates while retaining every material predecessor obligation, exception, scope and unknown. Document format (five-file or equivalent structured form) is a design choice, not an admission rule.
 
@@ -20,12 +20,13 @@ Run GSK reconstruction on held-out predecessor obligations and exceptions. Requi
 4. REP + SHR: representation independence and historical search reuse.
 5. IDTD + RSDC: theory discovery and recursive compression.
 6. CEA / V1511-KR-001: **already a full specified candidate**, but still requires implementation, tests, adversarial review and admission qualification.
-7. Other recovered directions only after owner collision/equivalence checks.
+7. [GSL foundation upgrade](v16/README.md#gsl-foundation-upgrade--six-pillars-cube-and-ring-2026-12-09): evaluate pillar-based gap detection, Cube state projection and Ring dependency-driven propagation against equivalent existing mechanisms; preserve typed semantics and admission gates.
+8. Other recovered directions only after owner collision/equivalence checks.
 
 This order is an evaluation preference, not a schedule or permission to skip prerequisite controls.
 
 ## Stage 4 — draft successor only
-A future **complete-source** v16 proposal may use `canonical/candidates/v16-draft/` or equivalent noncanonical workspace. The partial [v16 candidate workspace](v16/README.md) already exists for a substantive application-level HOME-001 candidate and should not be mistaken for a complete release. Each candidate change must carry: exact source candidate ID/edition/hash, owner, applicability, ObligationDiff, reconstruction/no-loss evidence, failure and fallback, tests/receipts, UNKNOWN/CONFLICT/INCOMPLETE items and source→successor links. Mark **NONCANONICAL EXPERIMENTAL**. Do not create a *full successor-source* directory until there is a substantive source-bound whole-release draft.
+A future **complete-source** v16 proposal may use `canonical/candidates/v16-draft/` or equivalent noncanonical workspace. The partial [v16 candidate workspace](v16/README.md) already exists for substantive application-level candidates and the GSL foundation upgrade and should not be mistaken for a complete release. Each candidate change must carry: exact source candidate ID/edition/hash, owner, applicability, ObligationDiff, reconstruction/no-loss evidence, failure and fallback, tests/receipts, UNKNOWN/CONFLICT/INCOMPLETE items and source→successor links. Mark **NONCANONICAL EXPERIMENTAL**. Do not create a *full successor-source* directory until there is a substantive source-bound whole-release draft.
 
 ## Stage 5 — independent admission
 Separate proposer, falsifier and admission authority. Apply REP independence discipline, rights/consent/privacy/safety/Human-Effect/authority/law reviews, external verification where required, and the explicit legitimate human admission boundary. Independent review and evidence do not themselves promote a release.
