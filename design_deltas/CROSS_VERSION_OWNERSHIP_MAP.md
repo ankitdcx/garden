@@ -20,6 +20,8 @@
 
 | v16 G16-MATH-001 | Research, Search, Reason, Compare, Proof, Knowledge, Dependency, AAP; GSL typed obligations | Extends CGCD/GSH, GCSC, IDTD, RSDC and PHY-XFER into bounded mathematical problem-solving; separate proof, novelty and empirical status; exact-artifact certificate binding and feasibility/optimality closure under existing owners | User's Dec 9 mathematical discovery request and covering-number regression | Noncanonical research-process candidate; scoped regression checks executed; implementation, independent expert verification and measured advantage pending |
 
+| v16 G16-SCU-001 | Runtime/CPI-P10, VEI; Reason, Dependency, Proof, Orchestrate/CPI-P11; existing ActionGate | Scoped belief-policy continuation under unresolved effects; preserves OCF/CLIC obligations and reuses MCC/REP/GCSC/RSDC; no new engine or authority | Dec 9 SCU proposal and three supplied reviews | [Noncanonical Rev 2](v16/GARDEN_SCU_001_CANDIDATE.md); atomic reconciliation, executable validation and matched strong-baseline evaluation pending |
+
 **Business/IP rights are separate from semantic ownership:** see [v16 rights notice](v16/README.md#proprietary-business-assets) and [LICENSE](../LICENSE); no reuse license or technical admission follows from a navigation link.
 
 **Ownership rule:** semantic authority stays with the named qualified source owner. An extension cannot create a new engine, right or source of authority through a link. Supersession requires an exact scoped owner decision, source hashes, impact closure and review. This map is not an atomic retention register.

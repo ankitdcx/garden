@@ -25,3 +25,7 @@ Files:
 ## 2026-10-09 reconciliation
 
 VEI complements [RCC](../rcc/README.md) (recursive change), [ERC](../erc/README.md) (evaluation reachability), [REP](../rep/README.md) (independent review), [MCC](../GARDEN_MCC_001_CANDIDATE.md) (material contexts), and [USM](../GARDEN_USM_001_CANDIDATE.md) (typed situation mapping).
+
+## 2026-12-09 SCU continuation candidate
+
+[G16-SCU-001 Rev 2](../../v16/GARDEN_SCU_001_CANDIDATE.md) proposes selective continuation across unresolved external effects as a noncanonical Runtime/VEI specialization. It preserves VEI freshness, exact binding, target guarantees, independent completion and reconciliation; no VEI or canonical rule is amended by this link.
