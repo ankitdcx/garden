@@ -1,6 +1,27 @@
 # G16-MATH-001 — Universal Mathematical Discovery Process
 
-**Date:** 2026-12-09 · **Revision:** 1.1 · **Status:** NONCANONICAL v16 PARTIAL CANDIDATE. Design only; implementation and independent validation pending.
+**Date:** 2026-12-09 · **Revision:** 1.2 · **Status:** NONCANONICAL v16 PARTIAL CANDIDATE. Design only; implementation and independent validation pending.
+
+## 0. Discoverability triage (autonomous discovery campaigns)
+
+Preserve universal investigation of researcher-selected questions. This gate prioritizes resource-bounded novel discovery, not mathematical legitimacy or solvability. Null results on famous problems do not establish impossibility of discovery.
+
+Freeze each candidate's exact statement, source/version/date, frontier bounds, improvement direction, certificate, verifier and budget. Score each axis 0–2 with evidence receipts; UNKNOWN is distinct from zero.
+
+| Axis | 0 | 1 | 2 |
+|---|---|---|---|
+| Certificate feasibility | No affordable check | Conditional/expensive check | Exact, cheap, scoped checker |
+| Structured search | No useful representation | Partial structure | Concrete bounded representation with exploitable structure |
+| Prior search saturation (inverse) | Strong prior search of same region | Mixed evidence | Documented relatively unexplored region |
+| Reachable frontier gap | No credible route in budget | Plausible but uncalibrated | Pilot/comparable data supports feasible strict improvement |
+
+Provisional eligibility: certificate=2, structure>=1, gap>=1, saturation>=1, all four evidenced, total>=6/8. Require faithful exact verifier with positive and negative tests; reject impossible improvements against certified bounds. Unknown/borderline cases may enter separately capped feasibility pilots, not scored discovery arms. Explicit researcher-selected questions bypass prioritization, not proof/novelty checks. Retain exploratory proof tracks and high-risk strata. Thresholds are uncalibrated heuristics, not probabilities; calibrate on frozen historical/held-out tasks before scoring.
+
+Candidate pools: covering-design bound tables (La Jolla and current successors), small Ramsey lower bounds, cap-set/kissing-type constructions, graph conjecture counterexamples and checkable algebraic constructions. FunSearch's dimension-8 cap set (https://doi.org/10.1038/s41586-023-06924-6) motivates certificate-based search, not a claim of Garden advantage. Absence of known optimality or literature hits does not imply low saturation or easy improvement. Survey current records, equivalent constructions and stronger results; log unknowns and access limits.
+
+Use a portfolio of many cheap, diverse, bounded attempts, exact witness rejection, deduplication, restarts, residual-guided repair and scoped reuse. Record all attempts, rediscoveries, near misses (not witnesses), and triage/search/check costs. Strict improvement over a dated table is not necessarily a world record; apply §5 independent novelty screening.
+
+GSL-compatible mapping: THING target/witness, VALUE bound/cost/score, RULE constraint/checker, CONTEXT scope/baseline, CLAIM eligibility/result, EVENT attempt/check, ACTION search/repair, TIME version/date; Agency/Space only when material. Research/Materiality/AAP allocate budgets; Search/COMPARE/GESTALT compare targets; GSL-KR/SHR retrieve prior work; GCSC/CGCD/GSH/IDTD/RSDC/REP route justified structural exploration; Proof/Compile check witnesses and equivalence. No new engine/schema or runtime execution claimed.
 
 ## 1. Objective and boundaries
 
@@ -44,6 +65,7 @@ Seed routing table, not exhaustive catalogue. Keep ordinary mathematics first-cl
 
 ## 4. Repeatable solving loop
 
+0. Select: for autonomous discovery apply §0 and freeze eligibility and campaign budget; otherwise record bypass reason.
 1. Observe/type: create problem record; verify source-target formulation and exact hypotheses.
 2. Knowledge survey: find standard results/methods and current literature status. Distinguish known answer, documented open question and status unknown. Save dates and sources; a stale conjecture list does not establish novelty.
 3. Compare ideas: complete applicability ledger; declare a testable strategy, preconditions and proof obligations for each selected path. Start with simplest adequate method and allocate bounded diverse exploration.
@@ -108,6 +130,8 @@ Representative routing: GSL-KR/Research for entropy baseline; REP/COMPARE for in
 
 Pre-register tasks, frozen source statements, solver/model versions, equal budgets, outcome criteria, contamination controls, checker and independent evaluation. Arms A strong domain-specialist method; B same AI/solvers ordinary search; C same AI/solvers + Garden typed applicability/CGCD/GSH routing; D C + qualified reuse/transfer. Match data, compute, tools, time and proof standard. Include known tasks, deliberately false claims, held-out lemma rediscovery, exact finite tasks, genuine open questions, ill-posed/undecidability cases. Count complete verified solutions, valid refutations, distinct verified useful partial results, false acceptance, upheld novelty claims, compute/time/tokens, overhead and failures. Rediscovery is calibration, not scientific novelty. If C vs B or D vs C shows no gain, report negative/null outcome and prefer simpler equivalent methods. No superiority from one uncontrolled success.
 
+**Triage evaluation.** Freeze the common pool and eligibility policy before scoring. Evaluate target selection separately (ordinary selection versus Garden triage under equal total campaign budgets including rejected-target costs); evaluate B/C/D search on identical preselected targets and budgets. Report the whole pool, eligible/deferred strata, failures, rediscoveries and verified improvements. Never compare B on famous problems to C on easy targets. Add T17: reproducible eligibility, unknown handling, selection/search separation, budget accounting and bypass fidelity, governed by the existing enforcement contract.
+
 **Mechanism hypotheses and ablations.** C may improve distinct relevant idea/lemma coverage, ranking of eligible paths, dispatch to suitable specialist solvers, persistent proof/failure bookkeeping, or cross-domain composition. These are hypotheses. In addition to B/C/D test C-coverage-only, C-ranking-only, C-dispatch-only, C-bookkeeping-only and C-cross-representation-only versus B with all other features fixed; where budget permits test leave-one-feature-out on C and combinations to detect interactions. Use the same underlying model, tool access, checker, task distribution and end-to-end budget; log feature flags and distinguish effect of retrieval/reuse (D) from routing (C). Pre-register endpoints, multiplicity/uncertainty, seeds and stopping; a null or negative result does not establish mechanism uselessness outside tested tasks. Arm A is an implemented or explicitly reproducible strong domain-specialist **method**, not an unmeasured human expert. Separate human-expert arm if used; report human time, expertise and tool budgets separately.
 
 **Contamination.** Record model release/training cutoff if documented, task and lemma publication dates, direct retrieval exposure, prior session/context and possible answer exposure. Check known public corpora or training membership only when genuinely accessible; no claim of inspecting proprietary training data. Classify each task/model pair CONFIRMED_EXPOSED, SUSPECTED, NO_KNOWN_EXPOSURE or UNKNOWN; no-known does not imply clean. Distinguish legitimate use of published lemmas from target-answer contamination. Freeze newly generated or independently withheld tasks/keys, use leakage controls, and report all tasks plus stratified results including/excluding flagged cases with unknowns visible. Never claim historical blindness merely from date masking or paraphrase.
@@ -120,7 +144,7 @@ Acceptance obligations (NOT EXECUTED): T01 source/domain/quantifier fidelity; T0
 
 ## 8. Copyable researcher prompt
 
-“Use G16-MATH-001 to attempt [exact question]. Load available Garden sources and the versioned idea catalogue. Preserve original statement, assumptions and domains in GSL-compatible typed records. Identify known results and unresolved obligations. Compare all materially relevant Garden ideas and standard methods, with source, applicability, prerequisites and selection reasons. Try simplest solution and diverse bounded representations, prove transformations, and search for exact counterexamples. Derive a complete proof or strongest verified partial result with remaining obligations. Verify independently from original statement, check novelty separately, and record reusable methods and failures. State sources and tools actually available and executed; distinguish manual review from formal checking. Budget: [resources].”
+“Use G16-MATH-001 to attempt [exact question], or first triage a frozen target pool under §0 for autonomous discovery. Load available Garden sources and the versioned idea catalogue. Preserve original statement, assumptions and domains in GSL-compatible typed records. Identify known results and unresolved obligations. Compare all materially relevant Garden ideas and standard methods, with source, applicability, prerequisites and selection reasons. Try simplest solution and diverse bounded representations, prove transformations, and search for exact counterexamples. Derive a complete proof or strongest verified partial result with remaining obligations. Verify independently from original statement, check novelty separately, and record reusable methods and failures. State sources and tools actually available and executed; distinguish manual review from formal checking. Budget: [resources].”
 
 ## 9. Repository integration
 
@@ -132,4 +156,4 @@ Intended path: design_deltas/v16/GARDEN_MATH_001_DISCOVERY_PROCESS.md. Add link 
 - [Cross-version ownership](../CROSS_VERSION_OWNERSHIP_MAP.md); REP, SHR, MCC, ERC and QSE are scoped noncanonical candidate comparisons.
 - [LICENSE](../../LICENSE) unchanged.
 
-Revision 1.1 incorporates two user-supplied reviews and manual correction of example mathematics and scoped literature checks; adds compact/deep modes, obstruction recursion, evidence-gated statuses and diagnostic evaluation. Procedure specified; executable GSL integration, complete atomic audit, independent validation, original mathematical discovery and measured Garden advantage remain unestablished.
+Revision 1.2 adds discoverability triage and separates selection from search evaluation; scoring is uncalibrated. Revision 1.1 incorporates two user-supplied reviews and manual correction of example mathematics and scoped literature checks; adds compact/deep modes, obstruction recursion, evidence-gated statuses and diagnostic evaluation. Procedure specified; executable GSL integration, complete atomic audit, independent validation, original mathematical discovery and measured Garden advantage remain unestablished.
