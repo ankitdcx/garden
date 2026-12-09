@@ -126,6 +126,12 @@ Let F be a finite union-closed family of finite sets containing a nonempty membe
 
 Representative routing: GSL-KR/Research for entropy baseline; REP/COMPARE for incidence, order and entropy representations; CGCD/IDTD for missing dependency-aware inequalities; Proof for checking closure and entropy assumptions; finite enumeration for small cases only. No full idea audit or computation executed. Sanity cases: full power set (nonempty ground set) has frequency exactly 1/2; all sets containing x plus the empty set have x in at least half. Family of all sets of size <=k generally fails union closure for 0<k<|U| and is rejected, not a valid test. The frequency optimization remains unresolved at threshold 1/2; no new lemma obtained. SEARCH_INCOMPLETE / UNKNOWN for universal claim; known bounds are literature evidence only; proof UNREVIEWED for any new claim; novelty UNKNOWN, contribution UNMEASURED. Record gap and approaches, not an invented search or proof. Both walkthroughs are illustrative/manual partial-result paths; they do not demonstrate full execution of the ten-step runtime or comparative advantage.
 
+
+
+### 6.3 Exact finite line-graph census (research evidence)
+
+See [G16-MATH-001 line-graph census](../../verification/v16/G16_MATH_001_LINE_GRAPH_CENSUS.md) for exact finite exclusions through order nine and order ten with cyclomatic number at most two, published witness rechecks, reproduction receipts and candidate minimality results. Novelty remains unknown; independent review and matched Garden evaluation are pending. This is a scoped feasibility pilot, not canonical admission.
+
 ## 7. Evaluation and admission
 
 Pre-register tasks, frozen source statements, solver/model versions, equal budgets, outcome criteria, contamination controls, checker and independent evaluation. Arms A strong domain-specialist method; B same AI/solvers ordinary search; C same AI/solvers + Garden typed applicability/CGCD/GSH routing; D C + qualified reuse/transfer. Match data, compute, tools, time and proof standard. Include known tasks, deliberately false claims, held-out lemma rediscovery, exact finite tasks, genuine open questions, ill-posed/undecidability cases. Count complete verified solutions, valid refutations, distinct verified useful partial results, false acceptance, upheld novelty claims, compute/time/tokens, overhead and failures. Rediscovery is calibration, not scientific novelty. If C vs B or D vs C shows no gain, report negative/null outcome and prefer simpler equivalent methods. No superiority from one uncontrolled success.
