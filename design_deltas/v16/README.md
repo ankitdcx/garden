@@ -1,8 +1,8 @@
-# Garden v16 — universal design and HOME-001
+# Garden v16 — universal design and foundation upgrades
 
 **Status:** NONCANONICAL PARTIAL CANDIDATE — NOT A COMPLETE SUCCESSOR RELEASE.
 
-Garden v16 retains two directions: BIZ-001, the universal modular business design and optimization framework, and HOME-001, the applied modular housing-system design. It does not replace Garden v15.5 / GSL v45.1 or admit any earlier candidates.
+Garden v16 retains BIZ-001, the universal modular business design and optimization framework, HOME-001, the applied modular housing-system design, and a GSL foundation upgrade for the Six Pillars, Cube and Ring. It does not replace Garden v15.5 / GSL v45.1 or admit any earlier candidates.
 
 ## Documents
 
@@ -12,6 +12,22 @@ Garden v16 retains two directions: BIZ-001, the universal modular business desig
 - [HOME-001 verification](HOME_001_VERIFICATION.md): 31 test obligations, counterexamples, evidence and admission requirements.
 
 The design uses 4 × 4 ft (16 sq ft) planning cells, optional interchangeable walls and doors on eligible edges, adaptable rooms and paths, adjoining site-planning cells, variable requested floors and basements, a central stair/lift/slide zone, and variable-count/size/placement structural supports optimized for feasible total construction cost. Legal site rights, structural engineering, physical interfaces, safety and cost superiority remain unverified. See the detailed design for constraints and exceptions.
+
+## GSL foundation upgrade — Six Pillars, Cube and Ring (2026-12-09)
+
+**Status:** design candidate; implementation and independent validation pending.
+
+- **Six Pillars — understand the situation.** Existence: what exists? Change: what happens? Agency: who acts and with what authority? Law: what rules apply? Value: what is true, preferred or required? Frame: when, where and under what conditions? Use these questions to find missing material information and obligations. Record satisfied, partial, unknown or not applicable, with reasons and evidence. Scale the review to risk and need; missing material information blocks the dependent decision, not unrelated work.
+- **Ten Core Objects and 24 Relations — represent knowledge precisely.** Keep them all. Pillars are overlapping semantic dimensions, not substitute types. ACTION involves both Change and Agency; EVENT differs from ACTION; CLAIM differs from VALUE; TIME, SPACE and CONTEXT remain distinct.
+- **Cube — represent and retrieve state.** Use existing scoped projections and indexes for relevant knowledge, comparison and simulation. The typed graph remains authoritative. Preserve identity, versions, branches, scope, evidence, uncertainty and access rights. Refresh affected views. A projection may replace the graph only in a fragment with an existing valid ProjectionCorrespondenceProof.
+- **Ring — process change.** Use existing Events, Dependency and execution mechanisms to follow material changes and their consequences, including across regions. Deduplicate invalidations, recompute affected results and propagate changes as needed. Preserve time, event, action, transition, recurrence, causal history, replay and branch isolation. Bound feedback using admitted convergence or liveness rules. Report partial or unknown on exhaustion; never skip required dependencies, safety or authority checks.
+- **Existing capabilities — do the work.** Reason and GSL-KR find gaps; Proof verifies obligations and correspondence; Compare evaluates alternatives; TRAIN fills supported knowledge gaps; GESTALT integrates understanding; GAIA reuses valid results and avoids unnecessary work; GCSC checks material pillar applicability. Reuse results only while their scope, evidence, policies and dependencies remain valid. These are proposed bindings to existing owners, not new engines or admission of earlier candidates.
+
+**Example:** Moving a wall in HOME-001 changes the Cube's layout. Ring follows affected structural, fire, access, service and cost dependencies. The pillars help identify missing people, permissions, rules, objectives and site conditions. Engineering and legal checks still control the decision.
+
+**Validation:** Bare pillar labels cannot uniquely recover all ten types. Typed mappings can preserve those distinctions. Scoped propagation and indexed retrieval may reduce work relative to full recomputation or scanning, but equivalent optimized graphs can achieve the same result. Do not claim unique performance, universal completeness or energy savings. Test type/relation preservation, gap detection against existing Reason/GCSC, cross-scope propagation, stale or denied views, revocation, feedback and replay; compare end-to-end costs including indexing and routing against optimized graph baselines. Keep the simpler equivalent method if the upgrade adds no value. Full implementation, evidence receipts, no-loss reconciliation and independent admission remain pending.
+
+**Source bindings:** [canonical technical specification](../../canonical/current/Garden_Technical_v15.5_FULL_2026-09-12.txt) §§2.1–2.3 and 2.11; [event-driven context routing](../v15.7/EVENT-DRIVEN-CONTEXT-ROUTING-CANDIDATE.md); [GCSC](../v15.10/GSL_COMBINATORIAL_SEMANTIC_COVERAGE_v0.1.md). Preserve existing ONT and CXR invariants and successor admission requirements. No new module, Core Object, relation, form, theory or authority is introduced.
 
 ## Proprietary business assets
 
