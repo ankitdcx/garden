@@ -8,7 +8,7 @@ Garden v16 retains BIZ-001, the universal modular business design and optimizati
 
 - [Adaptive representation and foundation research — Revision 4](GARDEN_V16_ADAPTIVE_REPRESENTATION_REV4.md): stable GSL meaning, task-dependent views, verified transformations, bounded selection, separately governed foundation research and negative synthetic benchmark evidence.
 
-- [G16-MATH-001 — Universal mathematical discovery process](GARDEN_MATH_001_DISCOVERY_PROCESS.md): bounded idea selection, proof and counterexample search, novelty screening, research prompt and 16 unexecuted acceptance obligations; design only.
+- [G16-MATH-001 — Universal mathematical discovery process](GARDEN_MATH_001_DISCOVERY_PROCESS.md): bounded idea selection, proof and counterexample search, novelty screening, exact-certificate closure and a checked covering-number calibration regression; 18 acceptance obligations, full enforcement/independent validation pending.
 
 - [BIZ-001 — Universal modular business design framework](GARDEN_BIZ_001_FRAMEWORK.md): general method, cost/constraint optimization and research evaluation; no proven universal optimizer.
 
