@@ -25,7 +25,7 @@ All of the following remain noncanonical; inclusion does not mean the proposed m
 | Whole-design successor candidates | [v15.6 and v15.7](canonical/candidates/README.md) |
 | Generative design, abstraction and scientific research | [v15.10](design_deltas/v15.10/README.md) |
 | Focused technical and knowledge-assimilation candidates | [v15.11](design_deltas/v15.11/CANDIDATE_RETENTION_LEDGER.md) |
-| Modular housing, universal design and mathematical discovery | [v16 partial candidate](design_deltas/v16/README.md) — [HOME-001](design_deltas/v16/GARDEN_HOME_001_CANDIDATE.md), [BIZ-001](design_deltas/v16/GARDEN_BIZ_001_FRAMEWORK.md), [G16-MATH-001](design_deltas/v16/GARDEN_MATH_001_DISCOVERY_PROCESS.md) |
+| Modular housing, universal design, mathematical discovery and safe continuation | [v16 partial candidate](design_deltas/v16/README.md) — [HOME-001](design_deltas/v16/GARDEN_HOME_001_CANDIDATE.md), [BIZ-001](design_deltas/v16/GARDEN_BIZ_001_FRAMEWORK.md), [G16-MATH-001](design_deltas/v16/GARDEN_MATH_001_DISCOVERY_PROCESS.md), [G16-SCU-001](design_deltas/v16/GARDEN_SCU_001_CANDIDATE.md) |
 | Cross-version research and source dependencies | [Design-delta index](design_deltas/README.md) · [Consolidation index](design_deltas/GARDEN_15X_NONCANONICAL_CONSOLIDATION_INDEX.md) |
 
 ## Historical design archive

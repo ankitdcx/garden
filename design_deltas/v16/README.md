@@ -2,9 +2,11 @@
 
 **Status:** NONCANONICAL PARTIAL CANDIDATE — NOT A COMPLETE SUCCESSOR RELEASE.
 
-Garden v16 retains BIZ-001, the universal modular business design and optimization framework, HOME-001, the applied modular housing-system design, the GSL adaptive representation and foundation research candidate (Revision 4), and G16-MATH-001, the universal mathematical discovery process. It does not replace Garden v15.5 / GSL v45.1 or admit any earlier candidates.
+Garden v16 retains BIZ-001, the universal modular business design and optimization framework, HOME-001, the applied modular housing-system design, the GSL adaptive representation and foundation research candidate (Revision 4), G16-MATH-001, the universal mathematical discovery process, and G16-SCU-001, safe continuation under uncertainty. It does not replace Garden v15.5 / GSL v45.1 or admit any earlier candidates.
 
 ## Documents
+
+- [G16-SCU-001 — Safe Continuation Under Uncertainty, Rev 2](GARDEN_SCU_001_CANDIDATE.md): Runtime/VEI specialization for bounded belief-policy safety, late commits, interference and conservative abstraction; no demonstrated advantage over strong guarded workflows; validation pending.
 
 - [Adaptive representation and foundation research — Revision 4](GARDEN_V16_ADAPTIVE_REPRESENTATION_REV4.md): stable GSL meaning, task-dependent views, verified transformations, bounded selection, separately governed foundation research and negative synthetic benchmark evidence.
 
