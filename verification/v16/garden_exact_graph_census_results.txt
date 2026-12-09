@@ -1,0 +1,14 @@
+1 graphs=1 core_violations=0 sharp_violations=0 maximum_signature=0 sharp_equalities=0
+2 graphs=1 core_violations=0 sharp_violations=0 maximum_signature=0 sharp_equalities=0
+3 graphs=2 core_violations=0 sharp_violations=0 maximum_signature=0 sharp_equalities=0
+4 graphs=6 core_violations=0 sharp_violations=0 maximum_signature=0 sharp_equalities=0
+5 graphs=21 core_violations=0 sharp_violations=0 maximum_signature=1 sharp_equalities=1
+6 graphs=112 core_violations=0 sharp_violations=0 maximum_signature=1 sharp_equalities=0
+7 graphs=853 core_violations=0 sharp_violations=0 maximum_signature=1 sharp_equalities=1
+8 graphs=11117 core_violations=0 sharp_violations=0 maximum_signature=1 sharp_equalities=0
+9 graphs=261080 core_violations=0 sharp_violations=0 maximum_signature=1 sharp_equalities=6
+10 (c<=2) graphs=3441 core_violations=0 sharp_violations=0 maximum_signature=1 sharp_equalities=0
+n 9 m 12 c 4 line inertia (6, 0, 6)
+n 10 m 13 c 4 line inertia (7, 0, 6)
+n 10 m 11 c 2 line inertia (5, 1, 5)
+n 11 m 12 c 2 line inertia (6, 1, 5)
