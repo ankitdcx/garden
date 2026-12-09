@@ -2,9 +2,11 @@
 
 **Status:** NONCANONICAL PARTIAL CANDIDATE — NOT A COMPLETE SUCCESSOR RELEASE.
 
-Garden v16 retains BIZ-001, the universal modular business design and optimization framework, HOME-001, the applied modular housing-system design, and a GSL foundation upgrade for the Six Pillars, Cube and Ring. It does not replace Garden v15.5 / GSL v45.1 or admit any earlier candidates.
+Garden v16 retains BIZ-001, the universal modular business design and optimization framework, HOME-001, the applied modular housing-system design, a GSL foundation upgrade for the Six Pillars, Cube and Ring, and G16-MATH-001, the universal mathematical discovery process. It does not replace Garden v15.5 / GSL v45.1 or admit any earlier candidates.
 
 ## Documents
+
+- [G16-MATH-001 — Universal mathematical discovery process](GARDEN_MATH_001_DISCOVERY_PROCESS.md): bounded idea selection, proof and counterexample search, novelty screening, research prompt and 16 unexecuted acceptance obligations; design only.
 
 - [BIZ-001 — Universal modular business design framework](GARDEN_BIZ_001_FRAMEWORK.md): general method, cost/constraint optimization and research evaluation; no proven universal optimizer.
 
