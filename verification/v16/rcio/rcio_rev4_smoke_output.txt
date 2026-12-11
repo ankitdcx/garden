@@ -1,0 +1,33 @@
+8 scoped assertions passed (type guard, counter, mock revocation, XOR4, cap and permission mask)
+matched
+greedy 0.63578 54.44 0.63034 0
+depth2 0.68437 360.84 0.64828 0
+hint_only 0.70966 516.36 0.65802 0.4
+hybrid 0.70966 631.55 0.6465 0.95
+rcio 0.70966 634.33 0.64622 0.95
+hidden
+greedy 0.63578 54.44 0.63034 0
+depth2 0.68437 360.84 0.64828 0
+hint_only 0.68437 361.84 0.64818 0
+hybrid 0.68437 631.89 0.62118 0.95
+rcio 0.68437 634.67 0.6209 0.95
+wrong
+greedy 0.63578 54.44 0.63034 0
+depth2 0.68437 360.84 0.64828 0
+hint_only 0.68437 394.79 0.64489 0
+hybrid 0.68437 631.54 0.62121 0.95
+rcio 0.68437 634.07 0.62096 0.95
+misspecified
+greedy 0.58237 54.68 0.57691 0
+depth2 0.62472 368.2 0.5879 0
+hint_only 0.63729 522.6 0.58503 0.4
+hybrid 0.63729 649.6 0.57233 1
+rcio 0.63729 649.6 0.57233 1
+calibrated
+greedy 0.58204 55 0.57654 0
+depth2 0.62374 375 0.58624 0
+hint_only 0.62886 529.4 0.57592 0.4
+hybrid 0.62886 649.6 0.5639 1
+rcio 0.62886 649.6 0.5639 1
+paired net RCIO - hybrid -0.00016179999999999992 95% stratified bootstrap [-2.9881e-04 -5.2800e-05]
+rows 500 policy evaluations 2500

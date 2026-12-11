@@ -22,6 +22,8 @@
 
 | v16 G16-SCU-001 | Runtime/CPI-P10, VEI; Reason, Dependency, Proof, Orchestrate/CPI-P11; existing ActionGate | Scoped belief-policy continuation under unresolved effects; preserves OCF/CLIC obligations and reuses MCC/REP/GCSC/RSDC; no new engine or authority | Dec 9 SCU proposal and three supplied reviews | [Noncanonical Rev 2](v16/GARDEN_SCU_001_CANDIDATE.md); atomic reconciliation, executable validation and matched strong-baseline evaluation pending |
 
+| v16 G16-RCIO-001 | Reason/Compare/Search, Proof, Knowledge/GSL-KR, Dependency/GCSC, GAIA/Resource Allocation, Runtime/SCU/VEI, existing ActionGate | Joint bounded next-step choice, guarded pruning, adaptive bundles, qualified incumbent/fallback and meta-budget; no new semantic owner | Dec 11 RCIO reviews and Rev 2–4 synthetic fixtures | [Noncanonical Rev 5](v16/GARDEN_RCIO_001_CANDIDATE.md); atomic reconciliation, T01–T12, independent validation and production benefit pending; same-information hybrid advantage unproved |
+
 **Business/IP rights are separate from semantic ownership:** see [v16 rights notice](v16/README.md#proprietary-business-assets) and [LICENSE](../LICENSE); no reuse license or technical admission follows from a navigation link.
 
 **Ownership rule:** semantic authority stays with the named qualified source owner. An extension cannot create a new engine, right or source of authority through a link. Supersession requires an exact scoped owner decision, source hashes, impact closure and review. This map is not an atomic retention register.
