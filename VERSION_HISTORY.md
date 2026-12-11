@@ -24,7 +24,7 @@ This page is a navigation summary. It does not itself admit, supersede or certif
 | v15.9.1 | [design_deltas/v15.9.1/](design_deltas/v15.9.1/) | GCSC, SAL and SAC source extracts and semantic patches | Noncanonical source extracts |
 | v15.10 | [design_deltas/v15.10/](design_deltas/v15.10/README.md) | Generative design, abstraction, technical candidates and scientific research | Noncanonical working design/research |
 | v15.11 | [design_deltas/v15.11/](design_deltas/v15.11/CANDIDATE_RETENTION_LEDGER.md) | Focused additive candidate directions and review material | Noncanonical candidate set |
-| v16.0 working candidate | [candidate workspace](design_deltas/v16/README.md) | **Partial** applied housing-system candidate HOME-001, verification plan and BIZ-001 universal framework; not a full five-file successor | Noncanonical candidate |
+| v16.0 working candidate | [candidate workspace](design_deltas/v16/README.md) | **Partial** HOME-001, BIZ-001, adaptive representation, mathematical discovery, SCU and RCIO (Rev 5, negative synthetic evidence retained); not a full five-file successor | Noncanonical candidate |
 | Future complete v16 | [evaluation note](design_deltas/FUTURE_V16_NONCANONICAL_DESIGN_NOTE.md) | Possible complete successor evaluation/reconstruction plan | Planning only |
 
 HOME-001 and BIZ-001 are proprietary assets subject to the [LICENSE](LICENSE).

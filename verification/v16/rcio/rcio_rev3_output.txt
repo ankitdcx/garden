@@ -1,0 +1,53 @@
+
+ matched 100
+greedy utility 0.63573 work 20.6 net@.0001 0.63367 regret 0.08627
+plain2 utility 0.68308 work 140.46 net@.0001 0.66903 regret 0.03892
+prune2 utility 0.68308 work 133.81 net@.0001 0.6697 regret 0.03892
+bundle utility 0.69845 work 37.92 net@.0001 0.69466 regret 0.02355
+same_hint utility 0.69845 work 37.92 net@.0001 0.69466 regret 0.02355
+scan utility 0.71481 work 373.96 net@.0001 0.67741 regret 0.00719
+oracle utility 0.722 work 767.73 net@.0001 0.64523 regret 0.0
+
+ hidden_hint 100
+greedy utility 0.63573 work 20.6 net@.0001 0.63367 regret 0.08627
+plain2 utility 0.68308 work 140.46 net@.0001 0.66903 regret 0.03892
+prune2 utility 0.68308 work 133.81 net@.0001 0.6697 regret 0.03892
+bundle utility 0.63573 work 21.6 net@.0001 0.63357 regret 0.08627
+same_hint utility 0.63573 work 21.6 net@.0001 0.63357 regret 0.08627
+scan utility 0.71481 work 373.96 net@.0001 0.67741 regret 0.00719
+oracle utility 0.722 work 767.73 net@.0001 0.64523 regret 0.0
+
+ wrong_hint 100
+greedy utility 0.63573 work 20.6 net@.0001 0.63367 regret 0.08627
+plain2 utility 0.68308 work 140.46 net@.0001 0.66903 regret 0.03892
+prune2 utility 0.68308 work 133.81 net@.0001 0.6697 regret 0.03892
+bundle utility 0.63573 work 24.8 net@.0001 0.63325 regret 0.08627
+same_hint utility 0.63573 work 24.8 net@.0001 0.63325 regret 0.08627
+scan utility 0.71481 work 373.96 net@.0001 0.67741 regret 0.00719
+oracle utility 0.722 work 767.73 net@.0001 0.64523 regret 0.0
+
+ misspecified 100
+greedy utility 0.58738 work 20.84 net@.0001 0.58529 regret 0.08395
+plain2 utility 0.61764 work 141 net@.0001 0.60354 regret 0.05369
+prune2 utility 0.61764 work 137.84 net@.0001 0.60386 regret 0.05369
+bundle utility 0.61602 work 39.44 net@.0001 0.61207 regret 0.05531
+same_hint utility 0.61602 work 39.44 net@.0001 0.61207 regret 0.05531
+scan utility 0.62691 work 354.68 net@.0001 0.59145 regret 0.04441
+oracle utility 0.67133 work 833.69 net@.0001 0.58796 regret 0.0
+
+ calibrated 100
+greedy utility 0.58782 work 21 net@.0001 0.58572 regret 0.08351
+plain2 utility 0.62206 work 141 net@.0001 0.60796 regret 0.04927
+prune2 utility 0.62206 work 141 net@.0001 0.60796 regret 0.04927
+bundle utility 0.61957 work 39.6 net@.0001 0.61561 regret 0.05176
+same_hint utility 0.61957 work 39.6 net@.0001 0.61561 regret 0.05176
+scan utility 0.62542 work 449.24 net@.0001 0.58049 regret 0.04591
+oracle utility 0.67133 work 833.69 net@.0001 0.58796 regret 0.0
+
+matched per family: utility greedy/prune2/bundle/scan/oracle
+single 0.864 0.86597 0.864 0.864 0.86597
+xor2 0.55789 0.72743 0.70372 0.72712 0.72802
+xor3 0.52681 0.5515 0.62441 0.64881 0.6518
+xor4 0.50094 0.50422 0.55847 0.57772 0.57907
+majority 0.72901 0.76626 0.74164 0.7564 0.78513
+Cases 500 policies 3500 all assertions passed
