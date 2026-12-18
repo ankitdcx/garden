@@ -1,6 +1,6 @@
 # G16-NCL-001 — historical experiment ledger
 
-Status: synthetic research evidence, not independent replication or Garden runtime certification. See [controlling candidate](../../../design_deltas/v16/GARDEN_NCL_001_CANDIDATE.md). Values transcribed from inspected conversation benchmark receipts; original sources/results remain in the conversation attachments, not all copied into this repository. Hashes below identify originals. No new training/benchmark rerun is claimed by this merge.
+Status: synthetic research evidence, not independent replication or Garden runtime certification. See [controlling candidate](../../../design_deltas/v16/GARDEN_NCL_001_CANDIDATE.md). Values transcribed from inspected conversation benchmark receipts; original current sources/results are archived byte-for-byte in [originals](originals/). Hashes below identify originals. The 2026-12-18 archival recheck is separately documented; no neural training rerun is claimed. [Detailed lineage](../../../design_deltas/v16/GARDEN_NCL_001_HISTORY.md).
 
 ## Storage / deterministic / incremental probes
 
@@ -31,7 +31,7 @@ All cached/uncached predictions identical. Decision-only removes predetermined a
 
 ## Original artifact identities
 
-SHA-256 (exact original conversation files; not claims that corresponding files exist in Git):
+SHA-256 (exact original saved conversation artifacts, now present in originals/):
 
 | File | SHA-256 |
 |---|---|
@@ -47,4 +47,4 @@ SHA-256 (exact original conversation files; not claims that corresponding files 
 | ncl_v21_cached_probe.py | 2888a58fb80271a2f01637377cffb7d1dc57f386eae9553ce84df54063d5d7da |
 | ncl_v21_cached_probe_results.json | ea2b61c301547c12174a5b663ad8a7625fcb764db69ba6ea61ce25c807f8c0d8 |
 
-Full source artifact ingestion and independent reproduction remain pending. Do not interpret receipt transcription as certified execution.
+The complete set of 15 distinct current source/results attachments found for the December 16 research is now archived. See [checksum manifest](ARTIFACT_MANIFEST.json), including GSL-UT/GUDR artifacts, ZIP members and duplicate alias, and [bounded local recheck](recheck_2026-12-18/README.md). Unavailable historical prose and older revised bytes are specifically disclosed in the lineage; independent replication, neural reruns and runtime certification remain pending. Do not interpret receipt transcription or local recheck as certified execution.

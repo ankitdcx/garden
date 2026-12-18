@@ -1,0 +1,132 @@
+{
+  "registry_sha256": "a2e1a7bb012fa95634623c29216f4cce7759f75d281eed663cf5e60a46366c15",
+  "source_sha256": "3de451dc7e247f0fcfc1d5c4db596322fe11e1fab259af412d1b5924c2b5b954",
+  "decoded_sha256": "3de451dc7e247f0fcfc1d5c4db596322fe11e1fab259af412d1b5924c2b5b954",
+  "exact_byte_comparison": true,
+  "source_bytes": 357,
+  "packet_bytes": 193,
+  "frame_count": 4,
+  "frames": [
+    {
+      "frame": "REPORT_PAIR",
+      "source_span_bytes": [
+        0,
+        94
+      ],
+      "objects": [
+        "TIME",
+        "THING",
+        "SPACE",
+        "VALUE",
+        "CLAIM"
+      ],
+      "fields": {
+        "date": "3 March 2025",
+        "source1": "sensor",
+        "value1": "72.50",
+        "unit1": "kWh",
+        "site": "Plant A",
+        "source2": "operator",
+        "value2": "70",
+        "unit2": "kWh"
+      },
+      "exact_numbers": {
+        "value1": "145/2",
+        "value2": "70"
+      },
+      "semantic_status": "SOURCE_ASSERTION_CANDIDATE",
+      "notes": "Two attributed reports; matching measured subject/time/scope not established. No contradiction or verified measurement inferred."
+    },
+    {
+      "frame": "CONDITIONAL_PERMISSION",
+      "source_span_bytes": [
+        94,
+        231
+      ],
+      "objects": [
+        "RULE",
+        "VALUE",
+        "THING",
+        "ACTION",
+        "CONTEXT"
+      ],
+      "fields": {
+        "metric": "demand",
+        "threshold": "80",
+        "unit": "kWh",
+        "resource": "battery",
+        "actor": "controller",
+        "target": "output",
+        "percent": "10",
+        "otherwise_target": "output"
+      },
+      "exact_numbers": {
+        "threshold": "80",
+        "percent": "10"
+      },
+      "semantic_status": "SOURCE_ASSERTION_CANDIDATE",
+      "notes": "Conditional permission and alternative obligation; no action authorization or execution inferred."
+    },
+    {
+      "frame": "UNCERTAIN_ESTIMATE",
+      "source_span_bytes": [
+        231,
+        303
+      ],
+      "objects": [
+        "THING",
+        "CLAIM",
+        "VALUE"
+      ],
+      "fields": {
+        "source": "analyst",
+        "percent": "15",
+        "metric": "saving"
+      },
+      "exact_numbers": {
+        "percent": "15"
+      },
+      "semantic_status": "SOURCE_ASSERTION_CANDIDATE",
+      "notes": "Attributed estimate, explicitly not guaranteed."
+    },
+    {
+      "frame": "APPROVAL_EXCLUSION",
+      "source_span_bytes": [
+        303,
+        357
+      ],
+      "objects": [
+        "THING",
+        "ACTION",
+        "CLAIM"
+      ],
+      "fields": {
+        "actor": "manager",
+        "object": "proposal",
+        "excluded": "execution"
+      },
+      "exact_numbers": {},
+      "semantic_status": "SOURCE_ASSERTION_CANDIDATE",
+      "notes": "Reported approval of proposal; exclusion of execution approval is not an authority grant."
+    }
+  ],
+  "semantic_equivalence": "UNKNOWN beyond template-level candidate interpretations",
+  "authority": "NO_EFFECTS",
+  "neural_compute_saving": "UNTESTED",
+  "original": "On 3 March 2025, the sensor reported 72.50 kWh at Plant A, while the operator reported 70 kWh. If demand exceeds 80 kWh and the battery is available, the controller may reduce output by 10%; otherwise, output must remain unchanged. The analyst estimates a 15% saving, but the estimate is not guaranteed. The manager approved the proposal, not its execution.",
+  "decoded": "On 3 March 2025, the sensor reported 72.50 kWh at Plant A, while the operator reported 70 kWh. If demand exceeds 80 kWh and the battery is available, the controller may reduce output by 10%; otherwise, output must remain unchanged. The analyst estimates a 15% saving, but the estimate is not guaranteed. The manager approved the proposal, not its execution.",
+  "packet_hex": "4e434c32a2e1a7bb012fa95634623c29216f4cce7759f75d281eed663cf5e60a46366c1501010c33204d6172636820323032350673656e736f72000202d238036b576807506c616e742041086f70657261746f7200020046036b5768820664656d616e6400020050036b576807626174746572790a636f6e74726f6c6c6572066f75747075740002000a066f75747075748307616e616c7973740002000f06736176696e6784076d616e616765720870726f706f73616c09657865637574696f6e",
+  "baseline_bytes": {
+    "raw": 357,
+    "zlib9": 236,
+    "bzip2": 281,
+    "lzma": 324
+  },
+  "registry_bytes": 2045,
+  "registry_zlib9_bytes": 799,
+  "tests": {
+    "round_trips": 3006,
+    "numeric_lexical_round_trips": 1000,
+    "malformed_packets_rejected": 7
+  }
+}
