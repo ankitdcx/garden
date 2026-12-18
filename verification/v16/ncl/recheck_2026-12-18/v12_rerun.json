@@ -1,0 +1,69 @@
+{
+  "scope": "synthetic controlled language, pure rule evaluation, not neural or full GSL",
+  "records": 20000,
+  "input_bytes": 2839126,
+  "seed": 161226,
+  "arms": {
+    "hybrid": {
+      "correct": 20000,
+      "neural_calls": 0,
+      "timings_ms": [
+        36.068,
+        38.638,
+        36.858,
+        35.701,
+        37.897,
+        35.075,
+        35.612,
+        35.909,
+        37.91
+      ],
+      "malformed_rejected": 6,
+      "median_ms": 36.068
+    },
+    "typed_interpreted": {
+      "correct": 20000,
+      "neural_calls": 0,
+      "timings_ms": [
+        108.532,
+        110.037,
+        106.138,
+        106.561,
+        111.503,
+        107.121,
+        106.988,
+        107.689,
+        107.288
+      ],
+      "malformed_rejected": 6,
+      "median_ms": 107.288
+    },
+    "typed_compiled": {
+      "correct": 20000,
+      "neural_calls": 0,
+      "timings_ms": [
+        68.919,
+        68.134,
+        71.905,
+        67.875,
+        68.029,
+        67.095,
+        67.745,
+        68.524,
+        69.978
+      ],
+      "malformed_rejected": 6,
+      "median_ms": 68.134
+    }
+  },
+  "timing_excludes": "archive IO, external verification, neural processing and model training; includes parse and computation",
+  "status_counts": {
+    "REQUIRED": 2129,
+    "NOT_REQUIRED": 13142,
+    "UNKNOWN": 4729
+  },
+  "example": {
+    "text": "Plant C414: daily demand 72.24 kWh; daily threshold 73.71 kWh; baseline daily consumption 26.98 kWh; reduction 100.00%; valid exemption no.",
+    "result": "('NOT_REQUIRED', None)"
+  }
+}

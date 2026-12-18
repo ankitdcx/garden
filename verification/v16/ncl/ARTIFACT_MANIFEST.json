@@ -1,0 +1,178 @@
+{
+  "scope": "G16-GSL-NCL-001 lineage, December 16 research; verified 2026-12-18",
+  "original_distinct_attachment_count": 15,
+  "original_zip_extraction_count": 1,
+  "existing_ledger_hash_matches": 11,
+  "files": [
+    {
+      "path": "originals/gsl_core_translator.py",
+      "bytes": 8737,
+      "sha256": "d783f72e73ef4b1147dc4595cffdb5180090b0e210b2c5840bb67154256471f5",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/gsl_core_translator_demo.json",
+      "bytes": 3278,
+      "sha256": "98dba9566166ef98f4244538a43666c7232d2c787132d4852f0789b382db0109",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/gsl_fe_microbenchmark.py",
+      "bytes": 3269,
+      "sha256": "1761a41b111323d2d2cf68078a0e9d3aaef6ea6c3cd001583a9c591be226c91e",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/gsl_ncl.py",
+      "bytes": 9779,
+      "sha256": "edf587ca0d3edfaeff0e13942627d01052accaba2aed452ffb8014609d0f3b96",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/gsl_ncl_results.json",
+      "bytes": 4424,
+      "sha256": "0b065b499687e72fcd64e19a57854983434245075de39e8750515952bdd60498",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/gudr.py",
+      "bytes": 12847,
+      "sha256": "f67d62148a890e5e0f4a8260c187438ca0f5b1b8db7676b0123c4d4ed9d667c5",
+      "origin": "extracted verbatim from gudr_prototype.zip"
+    },
+    {
+      "path": "originals/gudr_prototype.zip",
+      "bytes": 9954,
+      "sha256": "6703b31b399931b5405ce14636dad3452f05a9897613f74e87c4a509c4f0d880",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/gudr_results.json",
+      "bytes": 4446,
+      "sha256": "5597b3b4160adeb4cedd25d5054f4d4550d172d0ed896c3df5147f5321a2d1ef",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/ncl_review_benchmark.json",
+      "bytes": 2582,
+      "sha256": "e61efb44bb116950170e3d9b8fc4f79db075c96682a910cc073e4308af72b570",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/ncl_review_benchmark.py",
+      "bytes": 2576,
+      "sha256": "981bc6e1ddfb7268fb0c02c09544eeb1bd80e47d17b9c0b623811570bdb87e4e",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/ncl_v12_probe.py",
+      "bytes": 5959,
+      "sha256": "23d4b6d8c290da0999ce371b0af107930d7698e14f0684f3e85c7d698e3c7cbd",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/ncl_v12_probe_results.json",
+      "bytes": 1542,
+      "sha256": "ab0a4f006423a5a71a33c58a3a695378bc56c04c416a96d3fb6eb92c0ed3cafc",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/ncl_v13_oracle.py",
+      "bytes": 5054,
+      "sha256": "1cb4b4e21b69cd4597e6d0a0e20d0c7bbeac5eeb587ee42044e3a2ca2ed777eb",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/ncl_v13_oracle_results.json",
+      "bytes": 5126,
+      "sha256": "ad111b02a87ee1b492f62adaa6fbaaac8d8c5eee9da4d63e97285c811bea5398",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/ncl_v21_cached_probe.py",
+      "bytes": 4298,
+      "sha256": "2888a58fb80271a2f01637377cffb7d1dc57f386eae9553ce84df54063d5d7da",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "originals/ncl_v21_cached_probe_results.json",
+      "bytes": 4289,
+      "sha256": "ea2b61c301547c12174a5b663ad8a7625fcb764db69ba6ea61ce25c807f8c0d8",
+      "origin": "current saved historical attachment"
+    },
+    {
+      "path": "recheck_2026-12-18/README.md",
+      "bytes": 2772,
+      "sha256": "866e98b802b9dacda13239996dda1d34e6cb2792d8566f186197ad573a259888",
+      "origin": "2026-12-18 bounded local recheck"
+    },
+    {
+      "path": "recheck_2026-12-18/dictionary_rerun.json",
+      "bytes": 2581,
+      "sha256": "6add2b3786ee036fd914bb3839a3060de18c5759034f8cbbc0f330c4c979f258",
+      "origin": "2026-12-18 bounded local recheck"
+    },
+    {
+      "path": "recheck_2026-12-18/fe_rerun.txt",
+      "bytes": 219,
+      "sha256": "965599c1d1476895b83bb18197d77957b656fc4d1a7f5d48552fc6343d674076",
+      "origin": "2026-12-18 bounded local recheck"
+    },
+    {
+      "path": "recheck_2026-12-18/gudr_rerun.json",
+      "bytes": 4445,
+      "sha256": "99efdc3f9dc43b269bb2f68847c9198e88129809d23946c7dca750a38be83436",
+      "origin": "2026-12-18 bounded local recheck"
+    },
+    {
+      "path": "recheck_2026-12-18/ncl_rerun.json",
+      "bytes": 4424,
+      "sha256": "0b065b499687e72fcd64e19a57854983434245075de39e8750515952bdd60498",
+      "origin": "2026-12-18 bounded local recheck"
+    },
+    {
+      "path": "recheck_2026-12-18/translator_rerun.json",
+      "bytes": 3278,
+      "sha256": "98dba9566166ef98f4244538a43666c7232d2c787132d4852f0789b382db0109",
+      "origin": "2026-12-18 bounded local recheck"
+    },
+    {
+      "path": "recheck_2026-12-18/v12_rerun.json",
+      "bytes": 1547,
+      "sha256": "b8b4ad3590b9eb781f4022ecbca213aa27d000f29a8253a33bc6e95e284752d9",
+      "origin": "2026-12-18 bounded local recheck"
+    }
+  ],
+  "zip_members": [
+    {
+      "filename": "gudr.py",
+      "bytes": 12847,
+      "sha256": "f67d62148a890e5e0f4a8260c187438ca0f5b1b8db7676b0123c4d4ed9d667c5",
+      "canonical_path": "originals/gudr.py"
+    },
+    {
+      "filename": "gsl_core_translator.py",
+      "bytes": 8737,
+      "sha256": "d783f72e73ef4b1147dc4595cffdb5180090b0e210b2c5840bb67154256471f5",
+      "canonical_path": "originals/gsl_core_translator.py"
+    },
+    {
+      "filename": "gudr_results.json",
+      "bytes": 4446,
+      "sha256": "5597b3b4160adeb4cedd25d5054f4d4550d172d0ed896c3df5147f5321a2d1ef",
+      "canonical_path": "originals/gudr_results.json"
+    }
+  ],
+  "duplicate_aliases": [
+    {
+      "filename": "gudr_results(1).json",
+      "same_bytes_as": "originals/gudr_results.json",
+      "sha256": "5597b3b4160adeb4cedd25d5054f4d4550d172d0ed896c3df5147f5321a2d1ef"
+    }
+  ],
+  "source_limitations": [
+    "Exact full prose of every early revision not recovered; lineage is reconstructed from available reviews and artifacts.",
+    "Prior attachment file_id values for several revised files did not match their current Library records; older pinned revisions not materialized. Current saved artifacts match the existing Git ledger.",
+    "Neural probes not rerun; only standard-library experiments rechecked."
+  ]
+}

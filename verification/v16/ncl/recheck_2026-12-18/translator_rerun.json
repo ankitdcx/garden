@@ -1,0 +1,171 @@
+{
+  "original": "Mira owns a bakery in Pune. The bakery opens at 7 am. It employs 12 workers. It produces 240 loaves per day. Each loaf sells for 40 rupees.",
+  "decoded": "Mira owns a bakery in Pune. The bakery opens at 7 am. It employs 12 workers. It produces 240 loaves per day. Each loaf sells for 40 rupees.",
+  "exact": true,
+  "raw_bytes": 139,
+  "packet_bytes": 51,
+  "zlib_bytes": 118,
+  "template_registry_json_bytes": 905,
+  "registry_zlib_bytes": 327,
+  "packet_hex": "475554310181044d6972610662616b6572790450756e65820662616b65727907830c84f001066c6f6176657305046c6f616628",
+  "records": [
+    [
+      1,
+      [
+        "Mira",
+        "bakery",
+        "Pune"
+      ],
+      true
+    ],
+    [
+      2,
+      [
+        "bakery",
+        "7"
+      ],
+      true
+    ],
+    [
+      3,
+      [
+        "12"
+      ],
+      true
+    ],
+    [
+      4,
+      [
+        "240",
+        "loaves"
+      ],
+      true
+    ],
+    [
+      5,
+      [
+        "loaf",
+        "40"
+      ],
+      false
+    ]
+  ],
+  "semantic_view": [
+    {
+      "object": "CLAIM",
+      "predicate": "owns",
+      "relation_kind": "core",
+      "args": [
+        [
+          "THING",
+          "Mira"
+        ],
+        [
+          "THING",
+          "bakery"
+        ]
+      ],
+      "source_template": 1,
+      "status": "source_assertion_unverified",
+      "qualifiers": {}
+    },
+    {
+      "object": "CLAIM",
+      "predicate": "locatedIn",
+      "relation_kind": "domain",
+      "args": [
+        [
+          "THING",
+          "bakery"
+        ],
+        [
+          "SPACE",
+          "Pune"
+        ]
+      ],
+      "source_template": 1,
+      "status": "source_assertion_unverified",
+      "qualifiers": {}
+    },
+    {
+      "object": "CLAIM",
+      "predicate": "openingTime",
+      "relation_kind": "domain",
+      "args": [
+        [
+          "THING",
+          "bakery"
+        ],
+        [
+          "TIME",
+          7
+        ]
+      ],
+      "source_template": 2,
+      "status": "source_assertion_unverified",
+      "qualifiers": {
+        "meridiem": "am",
+        "timezone": "unknown"
+      }
+    },
+    {
+      "object": "CLAIM",
+      "predicate": "employeeCount",
+      "relation_kind": "domain",
+      "args": [
+        [
+          "VALUE",
+          12
+        ]
+      ],
+      "source_template": 3,
+      "status": "source_assertion_unverified",
+      "qualifiers": {
+        "subject": "It (unresolved)",
+        "unit": "workers"
+      }
+    },
+    {
+      "object": "CLAIM",
+      "predicate": "productionRate",
+      "relation_kind": "domain",
+      "args": [
+        [
+          "VALUE",
+          240
+        ],
+        [
+          "THING",
+          "loaves"
+        ]
+      ],
+      "source_template": 4,
+      "status": "source_assertion_unverified",
+      "qualifiers": {
+        "subject": "It (unresolved)",
+        "period": "day"
+      }
+    },
+    {
+      "object": "CLAIM",
+      "predicate": "salePrice",
+      "relation_kind": "domain",
+      "args": [
+        [
+          "THING",
+          "loaf"
+        ],
+        [
+          "VALUE",
+          40
+        ]
+      ],
+      "source_template": 5,
+      "status": "source_assertion_unverified",
+      "qualifiers": {
+        "unit": "rupees per item"
+      }
+    }
+  ],
+  "roundtrip_cases": 2011
+}

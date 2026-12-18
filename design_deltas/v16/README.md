@@ -6,7 +6,7 @@ Garden v16 retains BIZ-001, the universal modular business design and optimizati
 
 ## Documents
 
-- [G16-GSL-NCL-001 — Native Computational Language, Rev 2.1](GARDEN_NCL_001_CANDIDATE.md): functional internal reasoning, native numeric and positional representations, selective computation and qualified reuse; conventional baselines win existing tests; 25-direction research inventory, four sequential pilots, no demonstrated Garden-specific efficiency. [Evidence ledger](../../verification/v16/ncl/README.md).
+- [G16-GSL-NCL-001 — Native Computational Language, Rev 2.1](GARDEN_NCL_001_CANDIDATE.md): functional internal reasoning, native numeric and positional representations, selective computation and qualified reuse; conventional baselines win existing tests; 25-direction research inventory, four sequential pilots, no demonstrated Garden-specific efficiency. [Detailed lineage (GUIB, FE, UT, GUDR and NCL)](GARDEN_NCL_001_HISTORY.md); [evidence ledger and original artifacts](../../verification/v16/ncl/README.md).
 
 - [G16-HEALTH-001 — Directed lifetime biological development, Rev 0.1](GARDEN_HEALTH_001_CANDIDATE.md): minimum-effort whole-system activity planning, rotating microtasks, chemical and medication safety gates, recovery and measurement; noncanonical, clinical validation pending.
 
@@ -52,4 +52,3 @@ The active v16 workspace is limited to the listed candidates. Independent non-Ga
 - Freeze source versions and evidence; compare against the [cross-version ownership map](../CROSS_VERSION_OWNERSHIP_MAP.md); preserve source obligations, exceptions, negative cases and unknowns. Verify legal land and building rights, structural and excavation feasibility, fire, egress, services, accessibility, demountable interfaces, full costs and independent novelty assessment.
 - Require independent engineering, legal, safety, prior-art and matched-baseline evaluation before any claim of construction readiness or technical advantage. Publication is not a patent application or approval to construct.
 - Canonical remains [v15.5 / GSL v45.1](../../canonical/current/README.md). The [future complete v16 evaluation note](../FUTURE_V16_NONCANONICAL_DESIGN_NOTE.md) is separate planning. Any canonical successor requires a complete independently reviewed five-file source set, no-loss reconciliation and explicit authorized admission.
-
