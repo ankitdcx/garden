@@ -1,0 +1,427 @@
+{
+  "python": "3.12.16",
+  "rdflib": "7.6.0",
+  "owlrl": "7.6.2",
+  "methods": {
+    "plain": {
+      "preserved_input": 300,
+      "without_source": {
+        "clean": {
+          "n": 50,
+          "detected": 0,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "target": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "source": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "version": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "mode": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 50
+        },
+        "upstream": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        }
+      },
+      "with_source": {
+        "clean": {
+          "n": 50,
+          "detected": 0,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "target": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "source": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "version": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "mode": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "upstream": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        }
+      },
+      "clean50_ns": [
+        7403,
+        9949,
+        9879,
+        7554,
+        10159,
+        7344,
+        9979,
+        7494,
+        9988,
+        10520,
+        7334
+      ],
+      "median_ns": 9879
+    },
+    "map_fragment": {
+      "preserved_input": 300,
+      "without_source": {
+        "clean": {
+          "n": 50,
+          "detected": 0,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "target": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "source": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "version": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "mode": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 50
+        },
+        "upstream": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        }
+      },
+      "with_source": {
+        "clean": {
+          "n": 50,
+          "detected": 0,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "target": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "source": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "version": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "mode": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "upstream": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        }
+      },
+      "clean50_ns": [
+        365361,
+        395377,
+        393043,
+        408121,
+        438327,
+        417318,
+        425402,
+        411126,
+        315719,
+        355182,
+        308354
+      ],
+      "median_ns": 395377
+    },
+    "rdf_prov": {
+      "preserved_input": 300,
+      "without_source": {
+        "clean": {
+          "n": 50,
+          "detected": 0,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "target": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "source": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "version": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "mode": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 50
+        },
+        "upstream": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        }
+      },
+      "with_source": {
+        "clean": {
+          "n": 50,
+          "detected": 0,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "target": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "source": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "version": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "mode": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "upstream": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        }
+      },
+      "clean50_ns": [
+        6060483,
+        4751274,
+        4707763,
+        3790313,
+        4782622,
+        4945416,
+        4372749,
+        4132761,
+        3635254,
+        3719221,
+        3875802
+      ],
+      "median_ns": 4372749
+    },
+    "rdf_prov_owlrl": {
+      "preserved_input": 300,
+      "without_source": {
+        "clean": {
+          "n": 50,
+          "detected": 0,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "target": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "source": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "version": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "mode": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 50
+        },
+        "upstream": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        }
+      },
+      "with_source": {
+        "clean": {
+          "n": 50,
+          "detected": 0,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "target": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "source": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "version": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "mode": {
+          "n": 50,
+          "detected": 50,
+          "silent": 0,
+          "false_flags": 0,
+          "wrong_export": 0
+        },
+        "upstream": {
+          "n": 50,
+          "detected": 0,
+          "silent": 50,
+          "false_flags": 0,
+          "wrong_export": 0
+        }
+      },
+      "clean50_ns": [
+        127455206,
+        112007971,
+        110648820,
+        113246680,
+        112618780,
+        114204194,
+        119128490,
+        124900086,
+        113463084,
+        111801397,
+        116362266
+      ],
+      "median_ns": 113463084
+    }
+  }
+}
