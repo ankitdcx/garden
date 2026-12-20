@@ -2,9 +2,11 @@
 
 **Status:** NONCANONICAL PARTIAL CANDIDATE — NOT A COMPLETE SUCCESSOR RELEASE.
 
-Garden v16 retains BIZ-001, the universal modular business design and optimization framework, HOME-001, the applied modular housing-system design, the GSL adaptive representation and foundation research candidate (Revision 4), G16-MATH-001, the universal mathematical discovery process, G16-SCU-001, safe continuation under uncertainty, G16-RCIO-001, reality-constrained intelligence optimization, G16-HEALTH-001, directed lifetime biological development, and G16-GSL-NCL-001, native computational language and cognitive computation optimization. It does not replace Garden v15.5 / GSL v45.1 or admit any earlier candidates.
+Garden v16 retains BIZ-001, the universal modular business design and optimization framework, HOME-001, the applied modular housing-system design, the GSL adaptive representation and foundation research candidate (Revision 4), G16-MATH-001, the universal mathematical discovery process, G16-SCU-001, safe continuation under uncertainty, G16-RCIO-001, reality-constrained intelligence optimization, G16-HEALTH-001, directed lifetime biological development, G16-GSL-NCL-001, native computational language and cognitive computation optimization, and G16-GSL-MAP-001, scoped mapping and verification. It does not replace Garden v15.5 / GSL v45.1 or admit any earlier candidates.
 
 ## Documents
+
+- [G16-GSL-MAP-001 — Scoped mapping, corrected Rev 4](GARDEN_GSL_MAP_001_CANDIDATE.md) covers use-specific checks, joint probability, verification limits and effect-time authorization. The [pilot](../../verification/v16/gsl_map/GSL_MAP_Rev4_Pilot.md) found equal error detection with the same source check across four implementations. A frozen index reduced repeated audit cost on one document. [Replay and tests](../../verification/v16/gsl_map/README.md).
 
 - [G16-GSL-NCL-001 — Native Computational Language, Rev 2.1](GARDEN_NCL_001_CANDIDATE.md): functional internal reasoning, native numeric and positional representations, selective computation and qualified reuse; conventional baselines win existing tests; 25-direction research inventory, four sequential pilots, no demonstrated Garden-specific efficiency. [Detailed lineage (GUIB, FE, UT, GUDR and NCL)](GARDEN_NCL_001_HISTORY.md); [evidence ledger and original artifacts](../../verification/v16/ncl/README.md).
 
