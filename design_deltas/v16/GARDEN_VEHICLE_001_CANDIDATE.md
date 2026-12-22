@@ -1,6 +1,6 @@
 # G16-VEHICLE-001 — Configurable Vehicle Platform
 
-**Revision:** 5.0 — execution-oriented design specification  
+**Revision:** 5.1 — reconfigurable tooling architecture  
 **Status:** NONCANONICAL v16 candidate. No prototype, certification, regulatory approval, supplier commitment or commercial validation is claimed.  
 **Purpose:** Define a configurable vehicle architecture and a staged, evidence-led route from a small Indian customization studio to validated platform families.  
 **Boundary:** Existing Garden canonical structures remain unchanged. This document is a proposal, not engineering approval or permission to modify a road vehicle.
@@ -175,7 +175,25 @@ Maintain a partner register with scope, location, insurance validity, training, 
 
 Approved later upgrades may include panels, cabin modules, equipment or powertrain components only where the exact combination has passed compatibility and safety impact checks. Preserve vehicle identity, build/modification/inspection/repair/recall/software/warranty history.
 
-Adaptive surfaces (actuated panels, linkages, shape-memory/auxetic materials, variable-stiffness or folding structures) remain research only. Evaluate fatigue, impact, crash, environment, energy, mass, pinch hazards, fail-safe state, repair and certification. Fixed/replaceable panels remain the default.
+### 7.1 Reconfigurable dies and reusable forming cells
+
+**Design principle: create the tooling system once; reconfigure it for each approved part geometry instead of manufacturing a dedicated hard die for every body-panel variant.** Investigate a shared programmable tooling cell deployable across multiple vehicle models and, where capacity and process qualification permit, multiple plants.
+
+Candidate technologies:
+- **Multi-point/discrete-pin dies:** dense independently positioned pins form a programmable surface and lock into a rigid state before forming. Opposed arrays and a continuous compensation sheet or flexible counter-tool may be needed to prevent pin marks and distribute pressure.
+- **Segmented adaptive dies:** repositionable surface segments create a continuous or near-continuous tool contour for larger panels and higher loads.
+- **Flexible/dieless CNC or robotic forming:** programmable tool paths form suitable sheet parts without a dedicated matched die, where geometry, material, finish, accuracy and cycle time permit.
+- **Hybrid cells:** reusable base/tool frame, standardized replaceable contact faces, CNC finishing, robotic handling and inspection. Replace wear surfaces or interfaces rather than the complete die where practical.
+
+**Digital shape recipe:** each approved panel has versioned CAD plus machine-readable tooling data: pin/segment coordinates, tool offsets, blank outline, material grade/thickness, forming sequence, force limits, lubrication, springback compensation, inspection datums and process window. The controller loads the recipe, configures and locks the tool, probes/scans the actual surface, forms the part, measures the result and records corrections. Repeat orders reuse the stored recipe and qualified process window; no new dedicated die is manufactured for that repeat.
+
+**Shared plant architecture:** standardize cell interfaces, work envelope, press/robot connections, blank handling, energy/data connections, calibration artefacts, safety interlocks, recipe format and quality records. A plant may reuse a recipe only if its machine, resolution, force capacity, working envelope, calibration and process capability are qualified. Cross-plant portability requires correlation; identical output must not be assumed.
+
+**Limits:** this is not literally one universal die for every possible car part. Reconfigurable tooling has finite working area, curvature/resolution, pin pitch, force/stiffness, draw depth, material/thickness, undercut, edge/detail, surface-finish and cycle-time limits. Dedicated dies may remain better for very high-volume parts, complex deep draws, tight cosmetic surfaces or geometries outside the adaptive cell envelope. Validate wrinkling, tearing, springback, thinning, surface waviness/pin imprint, repeatability, fatigue, tool locking, actuator failure and safe fail-state. Structural/crash-relevant parts still require full engineering and homologation evidence.
+
+**Economics:** amortize one common adaptive cell across many part families, models and production runs. Compare lifecycle cost including cell capital, setup/reconfiguration, cycle time, energy, maintenance, calibration, scrap, finishing, inspection and throughput. Establish break-even mix/volume against conventional dies, CNC trimming, incremental forming and outsourced tooling.
+
+**Evidence status:** multi-point/reconfigurable dies and dieless forming are established research and development fields, not a new invention claimed here. Suitability for full-size automotive exterior panels, high-volume production, surface quality and multi-plant deployment remains UNKNOWN until representative demonstrators and production trials establish it.
 
 ## 8. Commercial sequence and pilot wedge
 
