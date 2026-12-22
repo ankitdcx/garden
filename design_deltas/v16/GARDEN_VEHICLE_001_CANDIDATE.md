@@ -250,7 +250,7 @@ For any later refurbishment/resale operation, model GST only after confirming th
 
 ## 10. Prior-art and comparator review starter set
 
-This is a research queue, not a novelty conclusion or a completed freedom-to-operate analysis.
+This is a research queue, not a novelty conclusion.
 
 | Comparator | Type | What to examine | Difference/questions for this proposal | Review state |
 |---|---|---|---|---|
