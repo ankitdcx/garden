@@ -147,3 +147,57 @@ Revision 2 preserves the original configurable certified-platform concept but ch
 The first pilot should use a narrow donor-model set, written intake and rejection criteria, a fully itemized bill of materials and labour record, pre/post inspection, lawful parts and alteration checks, a warranty reserve, and independently reconciled sale proceeds. Publish the actual sample size and losses as well as successful cases. Do not scale until repeatability and realized unit economics are demonstrated.
 
 **Revision 2 status:** strategy consolidated; no prototype, pilot, customer demand, supplier agreement, OEM interest, legal clearance or profit rate is established. All such claims remain UNKNOWN pending evidence.
+
+
+## 11. Revision 3 — computational safety engineering and AI-assisted validation
+
+The vehicle platform is intended to be **calculation-led and evidence-validated**. Safety-critical behaviour should be represented in explicit engineering models wherever practical. AI can help create and compare candidate designs, automate model setup, explore parameter spaces, detect anomalies, prioritize tests and explain trade-offs. It is not itself a source of safety authority, and a plausible simulation result is not proof that a manufactured vehicle is safe.
+
+### 11.1 Safety domains to model
+
+For each platform and affected configuration, identify applicable models and acceptance criteria for:
+
+- **Crashworthiness and occupant protection:** structural load paths, deformation, intrusion, energy absorption, restraint geometry and performance, occupant injury measures, rollover protection and relevant impact modes.
+- **Structure and durability:** static and dynamic loads, bending, torsion, fatigue, welds and joints, fasteners, material variability, corrosion, vibration and service life.
+- **Vehicle dynamics:** mass properties, centre of gravity, axle loads, braking, steering, suspension, traction, handling, stability and rollover propensity across payload and operating conditions.
+- **Thermal and energy systems:** engine/motor, battery, charging, fuel storage, cooling, thermal propagation, fire exposure, electrical isolation and fault conditions as applicable.
+- **Visibility and human factors:** direct and indirect vision, lighting, glare, controls, displays, reach, ingress/egress, occupant accommodation and foreseeable misuse.
+- **Pedestrian/road-user and environmental interaction:** external geometry, projections, pedestrian protection, noise, emissions and aerodynamic effects where applicable.
+- **Electrical, software and functional safety:** power distribution, wiring protection, fault detection, fail-safe behaviour, control-system interactions, cybersecurity and software update integrity where applicable.
+
+The applicable domain set depends on vehicle class, market, powertrain and configuration. The list is a coverage prompt, not a claim that every item applies identically to every vehicle.
+
+### 11.2 Computational workflow
+
+1. **Define the configuration envelope.** Freeze platform revision, body structure, material specifications, module interfaces, mass/payload bounds, occupants, operating conditions and intended regulatory markets.
+2. **Create traceable models.** Link geometry, material data, loads, boundary conditions, solver versions, assumptions, acceptance criteria and source requirements to the exact configuration revision.
+3. **Run deterministic engineering checks.** Use established structural, crash, multibody dynamics, CFD, thermal, electrical and control-system methods as applicable. Use hand calculations and simplified independent models as sanity checks where suitable.
+4. **Explore the design space.** Use parameter sweeps, sensitivity analysis, design-of-experiments, optimization and carefully bounded AI surrogate models to identify weak points and high-risk combinations. Surrogates may prioritize or approximate; they must not silently replace required high-fidelity analyses or tests.
+5. **Quantify uncertainty.** Evaluate material and manufacturing variation, tolerances, load uncertainty, model-form error, environmental conditions, ageing and numerical convergence. Report margins and uncertainty, not just a binary pass.
+6. **Validate the models.** Correlate predictions with physical component, subsystem and vehicle tests. Record discrepancies, calibration limits and the conditions under which the model is valid. Calibration to one test is not independent validation across all conditions.
+7. **Test representative and worst-case configurations.** Select tests using documented engineering rationale, sensitivity and equivalence classes. Include boundary cases and interaction effects; pairwise compatibility alone is not sufficient for multi-module systems.
+8. **Review and release.** Qualified engineers review evidence, deviations, unresolved risks and regulatory obligations. Required physical tests, statutory approvals and accountable human sign-off remain release gates.
+9. **Maintain configuration identity.** Tie every analysis, test, production batch, inspection and delivered vehicle to immutable platform, body, module, software and material revisions. A relevant change triggers documented impact analysis and revalidation.
+
+### 11.3 Evidence states and fail-closed rules
+
+- **PASS:** all required checks for the defined scope have acceptable, current evidence and required reviews are complete.
+- **FAIL:** a hard engineering, safety or legal constraint is violated; the configuration is rejected or redesigned.
+- **UNKNOWN:** evidence is missing, stale, out of scope, uncorrelated, or uncertainty exceeds the allowed bound. UNKNOWN is not approval.
+- **CONDITIONAL:** a configuration is permitted only within explicit operating, payload, maintenance, component or market restrictions, all of which must be enforceable and recorded.
+
+No AI-generated design, optimizer output, simulation-only result or customer-selected combination may move itself to PASS. A model result is valid only for its documented assumptions, scope, software version, material data and configuration identity.
+
+### 11.4 Reuse without overclaiming
+
+A validated platform core and module family can reduce repeated work when their interfaces and load paths are genuinely unchanged. Reuse requires a documented change-impact assessment. Changes to body geometry, roof/door structure, seats/restraints, glazing, mass, centre of gravity, powertrain, battery/fuel storage, suspension, brakes, software or manufacturing process may invalidate some or all prior evidence. The system should identify affected analyses and tests rather than presume either total invalidation or automatic carry-over.
+
+The aim is not to crash-test every theoretical combination blindly, nor to infer universal safety from a single representative test. Use engineering equivalence classes, sensitivity and worst-case selection to reduce redundant testing, then substantiate the approach with model correlation, physical tests and regulatory acceptance for the applicable vehicle class and market.
+
+### 11.5 Safety-engineering platform as a product capability
+
+The differentiating software layer could become a reusable **vehicle configuration and engineering platform**: a versioned library of certified/qualified platform envelopes, component interfaces, material data, validated models, test evidence, constraints and approved configuration families. AI becomes the design-space exploration and workflow-compression layer; conventional engineering methods, physical evidence and statutory processes remain authoritative.
+
+This capability may serve OEMs, body builders, refurbishment businesses and approved aftermarket suppliers. Its value must be demonstrated through reduced engineering time/cost without reduced safety, quality or regulatory compliance. No such efficiency or certification capability is currently demonstrated by this candidate.
+
+**Revision 3 status:** computational safety engineering is added as a core architectural requirement and potential platform capability. No validated vehicle model, correlated simulation, physical test, certification, regulatory acceptance, safety performance or engineering-cost reduction is claimed. All remain UNKNOWN pending evidence.
