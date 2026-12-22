@@ -22,7 +22,7 @@ Garden v16 retains BIZ-001, the universal modular business design and optimizati
 
 - [BIZ-001 — Universal modular business design framework](GARDEN_BIZ_001_FRAMEWORK.md): general method, cost/constraint optimization and research evaluation; no proven universal optimizer.
 
-- [G16-VEHICLE-001 — Modular chassis and AI-customized vehicle platform](GARDEN_VEHICLE_001_CANDIDATE.md): configurable body, seating, powertrain, energy capacity, equipment and full colour palette on validated platform families; optional adaptive-surface research. Engineering, regulatory, novelty and commercial validation remain UNKNOWN.
+- [G16-VEHICLE-001 — Modular vehicle platform and dignity-first refurbishment strategy, Rev 2](GARDEN_VEHICLE_001_CANDIDATE.md): prioritizes industrialized used-vehicle refurbishment and model-specific dignity-refresh packages for validation; retains bounded certified modular platforms as the long-term industrial track; defers morphing surfaces/configurable dies to research. Proposed margins and price points are unvalidated hypotheses. Engineering, regulatory, novelty and commercial validation remain UNKNOWN.
 
 - [HOME-001 — Modular reconfigurable housing design](GARDEN_HOME_001_CANDIDATE.md): controlling candidate specification.
 - [HOME-001 verification](HOME_001_VERIFICATION.md): 31 test obligations, counterexamples, evidence and admission requirements.
