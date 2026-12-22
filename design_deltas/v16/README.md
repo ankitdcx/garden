@@ -2,7 +2,7 @@
 
 **Status:** NONCANONICAL PARTIAL CANDIDATE — NOT A COMPLETE SUCCESSOR RELEASE.
 
-Garden v16 retains BIZ-001, the universal modular business design and optimization framework, HOME-001, the applied modular housing-system design, the GSL adaptive representation and foundation research candidate (Revision 4), G16-MATH-001, the universal mathematical discovery process, G16-SCU-001, safe continuation under uncertainty, G16-RCIO-001, reality-constrained intelligence optimization, G16-HEALTH-001, directed lifetime biological development, G16-GSL-NCL-001, native computational language and cognitive computation optimization, and G16-GSL-MAP-001, scoped mapping and verification. It does not replace Garden v15.5 / GSL v45.1 or admit any earlier candidates.
+Garden v16 retains BIZ-001, the universal modular business design and optimization framework, G16-VEHICLE-001, the modular chassis and AI-customized vehicle platform candidate, HOME-001, the applied modular housing-system design, the GSL adaptive representation and foundation research candidate (Revision 4), G16-MATH-001, the universal mathematical discovery process, G16-SCU-001, safe continuation under uncertainty, G16-RCIO-001, reality-constrained intelligence optimization, G16-HEALTH-001, directed lifetime biological development, G16-GSL-NCL-001, native computational language and cognitive computation optimization, and G16-GSL-MAP-001, scoped mapping and verification. It does not replace Garden v15.5 / GSL v45.1 or admit any earlier candidates.
 
 ## Documents
 
@@ -21,6 +21,8 @@ Garden v16 retains BIZ-001, the universal modular business design and optimizati
 - [G16-MATH-001 — Universal mathematical discovery process](GARDEN_MATH_001_DISCOVERY_PROCESS.md): bounded idea selection, proof and counterexample search, novelty screening, exact-certificate closure and a checked covering-number calibration regression; 18 acceptance obligations, full enforcement/independent validation pending.
 
 - [BIZ-001 — Universal modular business design framework](GARDEN_BIZ_001_FRAMEWORK.md): general method, cost/constraint optimization and research evaluation; no proven universal optimizer.
+
+- [G16-VEHICLE-001 — Modular chassis and AI-customized vehicle platform](GARDEN_VEHICLE_001_CANDIDATE.md): configurable body, seating, powertrain, energy capacity, equipment and full colour palette on validated platform families; optional adaptive-surface research. Engineering, regulatory, novelty and commercial validation remain UNKNOWN.
 
 - [HOME-001 — Modular reconfigurable housing design](GARDEN_HOME_001_CANDIDATE.md): controlling candidate specification.
 - [HOME-001 verification](HOME_001_VERIFICATION.md): 31 test obligations, counterexamples, evidence and admission requirements.
