@@ -1,6 +1,6 @@
 # G16-VEHICLE-001 — Configurable Vehicle Platform
 
-**Revision:** 5.1 — reconfigurable tooling architecture  
+**Revision:** 5.2 — programmable cold-forming architecture  
 **Status:** NONCANONICAL v16 candidate. No prototype, certification, regulatory approval, supplier commitment or commercial validation is claimed.  
 **Purpose:** Define a configurable vehicle architecture and a staged, evidence-led route from a small Indian customization studio to validated platform families.  
 **Boundary:** Existing Garden canonical structures remain unchanged. This document is a proposal, not engineering approval or permission to modify a road vehicle.
@@ -175,25 +175,192 @@ Maintain a partner register with scope, location, insurance validity, training, 
 
 Approved later upgrades may include panels, cabin modules, equipment or powertrain components only where the exact combination has passed compatibility and safety impact checks. Preserve vehicle identity, build/modification/inspection/repair/recall/software/warranty history.
 
-### 7.1 Reconfigurable dies and reusable forming cells
+### 7.1 Programmable cold sheet-forming and reusable tooling system
 
-**Design principle: create the tooling system once; reconfigure it for each approved part geometry instead of manufacturing a dedicated hard die for every body-panel variant.** Investigate a shared programmable tooling cell deployable across multiple vehicle models and, where capacity and process qualification permit, multiple plants.
+**Primary principle:** form suitable steel and aluminium sheet parts cold from digital geometry, using reusable CNC/robotic processes and configurable tooling. Avoid a dedicated hard die where a programmable process meets geometry, strength, surface, accuracy, rate and cost requirements. Use adaptive dies where they improve support, repeatability or cycle time. Use conventional dies where production volume or geometry justifies them.
 
-Candidate technologies:
-- **Multi-point/discrete-pin dies:** dense independently positioned pins form a programmable surface and lock into a rigid state before forming. Opposed arrays and a continuous compensation sheet or flexible counter-tool may be needed to prevent pin marks and distribute pressure.
-- **Segmented adaptive dies:** repositionable surface segments create a continuous or near-continuous tool contour for larger panels and higher loads.
-- **Flexible/dieless CNC or robotic forming:** programmable tool paths form suitable sheet parts without a dedicated matched die, where geometry, material, finish, accuracy and cycle time permit.
-- **Hybrid cells:** reusable base/tool frame, standardized replaceable contact faces, CNC finishing, robotic handling and inspection. Replace wear surfaces or interfaces rather than the complete die where practical.
+This is a reusable manufacturing architecture, not one machine or die for every panel. Heating is not the default. Cold forming is preferred when the selected alloy, temper, thickness, geometry and deformation permit it. Warm/hot forming is a separately qualified exception.
 
-**Digital shape recipe:** each approved panel has versioned CAD plus machine-readable tooling data: pin/segment coordinates, tool offsets, blank outline, material grade/thickness, forming sequence, force limits, lubrication, springback compensation, inspection datums and process window. The controller loads the recipe, configures and locks the tool, probes/scans the actual surface, forms the part, measures the result and records corrections. Repeat orders reuse the stored recipe and qualified process window; no new dedicated die is manufactured for that repeat.
+#### 7.1.1 Process selection
 
-**Shared plant architecture:** standardize cell interfaces, work envelope, press/robot connections, blank handling, energy/data connections, calibration artefacts, safety interlocks, recipe format and quality records. A plant may reuse a recipe only if its machine, resolution, force capacity, working envelope, calibration and process capability are qualified. Cross-plant portability requires correlation; identical output must not be assumed.
+Choose the least tooling-intensive process that passes engineering and economic requirements:
 
-**Limits:** this is not literally one universal die for every possible car part. Reconfigurable tooling has finite working area, curvature/resolution, pin pitch, force/stiffness, draw depth, material/thickness, undercut, edge/detail, surface-finish and cycle-time limits. Dedicated dies may remain better for very high-volume parts, complex deep draws, tight cosmetic surfaces or geometries outside the adaptive cell envelope. Validate wrinkling, tearing, springback, thinning, surface waviness/pin imprint, repeatability, fatigue, tool locking, actuator failure and safe fail-state. Structural/crash-relevant parts still require full engineering and homologation evidence.
+1. **Cutting and simple bending:** laser/waterjet/punch plus press brake or roll forming for blanks, brackets, flanges and simple profiles.
+2. **CNC incremental sheet forming (ISF):** a rounded tool follows a path over a clamped sheet, progressively forming a 3D surface. Single-point forming may use backing support; two-point forming uses a supporting tool/die. First candidate for prototypes, one-offs, repair panels and low-volume variants where cycle time and local thinning are acceptable.
+3. **Robotic incremental forming:** robot or multi-axis machine moves the tool. Flexible reach, but robot stiffness, deflection, calibration and accuracy under load must be proven. A stiff CNC gantry or press may be better for tighter tolerances.
+4. **Multi-point configurable tooling:** adjustable pins form a reconfigurable surface and lock before forming. Use a continuous compensation sheet, flexible face or counter-tool to reduce pin imprint and distribute load.
+5. **Segmented adaptive die:** repositionable segments create a supported contour for larger panels or higher loads. Validate segment gaps, contact pressure, surface continuity and locking strength.
+6. **Hybrid cell:** reusable frame, configurable supports, CNC/robotic forming, standard clamps, replaceable wear faces, trimming, drilling and inspection.
+7. **Conventional matched dies:** retain for very high-volume, fast-cycle, deep-draw, high-cosmetic or out-of-envelope parts.
 
-**Economics:** amortize one common adaptive cell across many part families, models and production runs. Compare lifecycle cost including cell capital, setup/reconfiguration, cycle time, energy, maintenance, calibration, scrap, finishing, inspection and throughput. Establish break-even mix/volume against conventional dies, CNC trimming, incremental forming and outsourced tooling.
+No process is suitable merely because a CAD model exists. Geometry, material, formability, surface class, tolerance, cycle time and cost decide.
 
-**Evidence status:** multi-point/reconfigurable dies and dieless forming are established research and development fields, not a new invention claimed here. Suitability for full-size automotive exterior panels, high-volume production, surface quality and multi-plant deployment remains UNKNOWN until representative demonstrators and production trials establish it.
+#### 7.1.2 Reusable cell architecture
+
+A standard cell comprises replaceable subsystems:
+
+- **Machine base:** rigid frame, CNC gantry or qualified robot/press, guarded work envelope and defined load capacity.
+- **Sheet handling:** standard blank datums, clamps, locating pins, edge restraint and safe loading/unloading.
+- **Forming head:** interchangeable rounded tools/holders, force or torque sensing where useful, tool identification and wear tracking.
+- **Adaptive support:** configurable pin bed, segmented support or reusable counter-tool.
+- **Motion/control:** multi-axis controller, collision limits, force/velocity limits, interlocks, emergency stop and safe recovery state.
+- **Metrology:** calibrated probe and/or 3D scanner, reference artefacts, datum fixtures and traceable measurement.
+- **Finishing:** trim, drill, deburr and edge-finish operations. Finishing must not hide unacceptable thinning, cracks or forming defects.
+- **Data layer:** CAD/mesh, material/process database, toolpath, calibration, sensor stream, inspection, recipe revision and part genealogy.
+- **Utilities:** electrical supply, extraction where required, lubrication/coolant management and safe material storage.
+
+Standardize mechanical, electrical, data, safety and calibration interfaces across cells. A copied cell is not qualified until capability and calibration are verified.
+
+#### 7.1.3 Material and blank definition
+
+Every job has a traceable material definition, not a generic “steel” or “aluminium” label. Record:
+- alloy/grade, temper and product standard;
+- thickness and permitted tolerance;
+- rolling direction and blank orientation;
+- supplier, sheet/coil batch and certificate;
+- tensile/yield data and elongation where available;
+- forming-limit data or validated equivalent;
+- anisotropy, bend-radius guidance and springback behaviour;
+- coating, finish, protective film and lubrication compatibility;
+- temperature limits and any approved warm-forming condition;
+- substitutions and requalification rules.
+
+Grades and tempers behave differently. A recipe is tied to an approved material specification and thickness range. Unknown properties block release.
+
+#### 7.1.4 Digital part recipe
+
+Each part has one version-controlled manufacturing package:
+1. Native parametric CAD and neutral exchange geometry.
+2. Part class: cosmetic/non-structural, functional, or safety/structural. Initial demonstrators are non-structural only.
+3. Surface class, tolerances, datums, edge and hole requirements.
+4. Blank outline, thickness, grade, temper, rolling direction and batch.
+5. Forming strategy and machine selection, with reason.
+6. Tool geometry/path, support/pin/segment positions and clamp plan.
+7. Sequence, incremental depth/step, feed/speed, force limits and lubrication.
+8. Predicted thinning, strain margin, springback and collision checks.
+9. Trim/drill/finish operations and allowances.
+10. Inspection points, scan alignment, acceptance limits and sampling plan.
+11. Approved machine IDs, calibration state, process window and revision.
+12. Operator instructions, hazards and stop conditions.
+
+A released recipe is immutable. Geometry, material, thickness, machine, tool, path or process-window changes create a new revision and impact assessment. Store measured corrections separately; never silently overwrite an approved recipe.
+
+#### 7.1.5 AI and simulation workflow
+
+AI assists engineering; it does not replace mechanics, material tests or accountable review.
+
+1. **Input:** brief, part envelope, interfaces, load case, appearance, cost target and platform variant.
+2. **Geometry:** generate/modify parametric CAD within interface and clearance constraints.
+3. **Manufacturability:** identify undercuts, inaccessible regions, minimum radii, blank feasibility, clamp zones and process limits.
+4. **Process selection:** compare bending, ISF, robotic ISF, adaptive support and conventional tooling against volume, geometry, quality and cycle time.
+5. **Physics simulation:** calibrated material models estimate strain, thinning, wrinkling, tearing, springback, tool force and collision. Simulation is planning evidence, not physical proof.
+6. **Toolpath:** generate candidate paths, step sizes, support positions and sequence.
+7. **Preflight:** check machine envelope, axes, tool reach, clamp collision, force/torque, safety zones, material/recipe match and calibration validity.
+8. **Human release:** qualified engineer approves geometry, process and limits before first physical run.
+9. **Closed-loop forming:** sensors record position, force/torque and machine state; stop on defined limits or abnormal behaviour.
+10. **Metrology:** scan/probe against datums; compare nominal and actual geometry, thickness and surface.
+11. **Correction:** calculate springback/systematic error; create a candidate compensated path. Review and re-run before accepting the new revision.
+12. **Learning:** retain successful and failed runs with material batch, machine, tool, recipe and measured outcome. Improve predictions only inside a validated domain.
+
+AI must expose uncertainty and out-of-domain conditions. It must not invent material properties, extrapolate a recipe to another alloy/machine, or mark a part PASS from a render or simulation.
+
+#### 7.1.6 Forming failure modes and controls
+
+Sheet forming is plastic deformation: material stretches, compresses, bends and springs back.
+
+| Failure mode | Cause | Controls/evidence |
+|---|---|---|
+| Tearing/cracking | Local strain exceeds formability | Material data, forming-limit assessment, path/step adjustment, thickness/strain inspection |
+| Excessive thinning | Strain concentration | Path/support redesign, sequence, thickness mapping and minimum-thickness limit |
+| Wrinkling | Compressive instability or poor blank restraint | Clamp/blank-holder design, support, path and sequence |
+| Springback | Elastic recovery after unloading | Material-specific compensation, scan, measured correction and repeatability |
+| Surface waviness/pin marks | Discrete support/tool imprint | Compensation face, finer support pitch, contact-pressure control, surface scan |
+| Dimensional drift | Machine compliance, calibration, thermal change or tool wear | Reference artefacts, stiffness checks, calibration, tool-life tracking |
+| Robot deflection | Robot compliance under load | Load-dependent calibration, force limits, stiff gantry/press alternative |
+| Edge/hole distortion | Sequence and local strain | Form/trim sequence, datum control and inspection |
+| Fatigue/tool failure | Repeated loads, poor locking or wear | Fatigue qualification, locking verification, inspection and safe fail-state |
+
+Cold does not mean force-free or risk-free. Never exceed a validated process window to rescue a failed part.
+
+#### 7.1.7 Common digital manufacturing interface
+
+Define a common recipe/cell interface:
+- coordinate system, units, datums and geometry version;
+- material specification and traceability;
+- machine capability: axes, envelope, force, stiffness, speed and accuracy;
+- tool/support identity;
+- recipe format and controller version;
+- calibration artefact and result;
+- safety interlock and machine-state protocol;
+- sensor/metrology data format;
+- acceptance criteria, inspection report and part genealogy.
+
+A receiving plant checks recipe compatibility, runs reference coupons, compares output with the originating cell and records correlation. If correlation fails, the recipe is not released there. Sharing a file does not prove identical parts.
+
+#### 7.1.8 Demonstrator plan
+
+**Stage A — material coupons**
+- Select one documented mild-steel specification and one documented aluminium specification.
+- Record thickness, grade/temper, rolling direction and certificates.
+- Form bends, shallow domes, channels and controlled-curvature coupons.
+- Measure force, geometry, thinning, surface, cracks, repeatability and cycle time.
+- Establish separate safe process windows for each material.
+
+**Stage B — one machine, multiple geometries**
+- Use one programmable CNC/ISF setup and standard blank interface.
+- Form at least five distinct non-structural demonstration parts from digital recipes without five dedicated matched dies.
+- Include shallow curvature, compound curvature, channel/flange, local feature and a representative trim/body-skin-like panel.
+- Repeat each recipe after setup removal/reload. Record any support fixtures; do not describe them as “no tooling”.
+
+**Stage C — adaptive support comparison**
+- Form selected parts using ISF alone and with multi-point/segmented support.
+- Compare geometry, thinning, surface, force, cycle time, setup and rework.
+- Keep adaptive support only where it measurably improves results.
+
+**Stage D — second-cell transfer**
+- Load a frozen recipe onto a second calibrated cell.
+- Run reference coupons, correlate measurements and record offsets.
+- Release only after the second cell meets the same acceptance criteria.
+
+**Stage E — representative vehicle panel**
+- Select one removable, non-load-bearing cosmetic panel.
+- Confirm no effect on crash structure, pedestrian protection, visibility, lighting, sealing, thermal behaviour or safety interfaces.
+- Inspect fit, edges, corrosion protection, water ingress where relevant and durability.
+- No structural, door-safety, roof, pillar or crash-load-path parts in this demonstrator.
+
+#### 7.1.9 Acceptance and records
+
+For each trial record material/batch/certificate; blank dimensions/orientation; machine/controller/tool/support/calibration revisions; recipe/operator/reviewer; force/torque/motion/alarms; geometry against datums; thickness/strain at critical regions; surface defects; cycle/setup time; energy/labour/scrap/rework; repeatability; second-cell correlation; and final PASS/FAIL/UNKNOWN with reasons.
+
+Set acceptance limits before the trial from part function, drawing tolerances, material/process capability and applicable standards. Do not invent universal accuracy, thinning, roughness or cycle-time thresholds. If no defensible limit exists, record the measurement and leave acceptance UNKNOWN.
+
+#### 7.1.10 Economics and process choice
+
+Compare total cost per accepted part:
+- cell capital and useful life;
+- tooling, support and wear-face cost;
+- CAD/CAE and process-engineering time;
+- setup and recipe preparation;
+- cycle time, labour and energy;
+- blank utilization, scrap and rework;
+- trimming, finishing, corrosion protection and inspection;
+- maintenance, calibration, tool replacement and downtime;
+- quality failures, warranty exposure and throughput;
+- recipe reuse across parts, models, batches and plants.
+
+Calculate break-even volume/product mix against conventional dies, outsourced stamping, CNC machining and other feasible processes. ISF may suit low-volume/high-variation work but lose on cycle time at high volume. Dedicated stamping may be the rational choice for stable high-volume parts. No cost advantage is claimed before measured trials and quotations.
+
+#### 7.1.11 Safety boundary
+
+Initial work is limited to coupons and non-structural demonstrators. No crash-load, occupant-protection, restraint, door-intrusion, steering/braking/suspension or fuel/battery/high-voltage enclosure parts without a separate engineering program and applicable testing/approval.
+
+Design machine guarding, safe loading, pinch/crush protection, tool retention, force limits, emergency stop, interlocks, stored-energy management and safe recovery before operation. Failed sensor, unlocked support, abnormal force, lost calibration or controller fault stops the cell in a defined safe state.
+
+#### 7.1.12 Evidence status and decision
+
+Incremental sheet forming, robotic forming, multi-point dies and adaptive tooling are established technology areas. This proposal combines them into a reusable recipe-driven cell architecture; it does not claim the underlying processes are new. Suitability for full-size automotive panels, cosmetic-grade surfaces, multi-material operation, high-volume cycle times and multi-plant transfer remains UNKNOWN until measured.
+
+**Primary R&D hypothesis:** one programmable cold-forming system can make multiple qualified low-volume sheet geometries from stored digital recipes, reducing dependence on dedicated hard dies. **Supporting hypothesis:** adaptive supports improve the process window for selected shapes. Both require coupon, repeatability, representative-panel and second-cell trials.
 
 ## 8. Commercial sequence and pilot wedge
 
