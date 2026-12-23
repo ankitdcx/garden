@@ -1,4 +1,0 @@
-python 3.12.16 groups 64 queries 512 updates 5000 output comparisons 2560512 oracle samples 37
-baseline median_ms 9.723 minmax 9.456 10.723
-candidate median_ms 9.459 minmax 9.312 13.604
-candidate reduction percent 2.72
